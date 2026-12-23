@@ -146,7 +146,7 @@ export function backtestCombinadas(filas) {
 }
 
 // Un pronóstico publicado no se retoca: así el historial es fiel.
-export function actualizar(previo, proximos, resultados, ahora = new Date()) {
+export function actualizar(previo, proximos, resultados, ahora = new Date(), repetido = () => false) {
   const todos = new Map((previo?.pronosticos ?? []).map(p => [p.id, p]));
   const mismo = (p, div, l, v) => p.div === div && p.local === l && p.visitante === v;
   const pendientes = () => [...todos.values()].filter(p => p.estado === 'pendiente');
@@ -161,11 +161,11 @@ export function actualizar(previo, proximos, resultados, ahora = new Date()) {
   }
 
   const porDia = {};
-  for (const p of todos.values()) porDia[p.inicio.slice(0, 10)] = (porDia[p.inicio.slice(0, 10)] ?? 0) + 1;
+  for (const p of todos.values()) if (!p.casa) porDia[p.inicio.slice(0, 10)] = (porDia[p.inicio.slice(0, 10)] ?? 0) + 1;
   const abiertos = pendientes();
   const nuevos = pronosticar(proximos)
     .filter(p => new Date(p.inicio) > ahora && !todos.has(p.id)
-      && !abiertos.some(q => mismo(q, p.div, p.local, p.visitante)))
+      && !abiertos.some(q => mismo(q, p.div, p.local, p.visitante) || repetido(p, q)))
     .sort((a, b) => b.valor - a.valor);
   for (const p of nuevos) {
     const d = p.inicio.slice(0, 10);

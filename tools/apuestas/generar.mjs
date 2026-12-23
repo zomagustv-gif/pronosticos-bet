@@ -1,6 +1,7 @@
 // Descarga datos de football-data.co.uk y actualiza apuestas.json. Uso: node tools/apuestas/generar.mjs
 import { readFile, writeFile } from 'node:fs/promises';
 import { LIGAS, REGLAS, REGLAS_COMBI, leerCSV, actualizar, backtest, backtestCombinadas, candidatas, resumen } from './motor.mjs';
+import { actualizarEspn, descargar, mismoPartido } from './espn.mjs';
 
 const BASE = 'https://football-data.co.uk';
 const SALIDA = new URL('../../apuestas.json', import.meta.url);
@@ -53,9 +54,15 @@ if (prueba?.clave !== clave) {
   prueba = r ? { clave, desde: inicioTemp - 3, hasta: inicioTemp, ...r, combinadas: backtestCombinadas(cerradas) } : null;
 }
 
-const pronosticos = actualizar(previo, proximos, actual, ahora);
+const base = actualizar(previo, proximos, actual, ahora, mismoPartido);
+const espn = actualizarEspn(base, await descargar(base.filter(p => p.estado === 'pendiente'), ahora), ahora);
+const { pronosticos } = espn;
+const conBet365 = candidatas(proximos, ahora);
+const paraCombinar = [...conBet365, ...espn.candidatas.filter(p => !conBet365.some(q => mismoPartido(p, q)))]
+  .sort((a, b) => a.inicio.localeCompare(b.inicio));
 await writeFile(SALIDA, JSON.stringify({
   actualizado: ahora.toISOString(), reglas: REGLAS, prueba,
-  historial: resumen(pronosticos), pronosticos, candidatas: candidatas(proximos, ahora),
+  historial: resumen(pronosticos.filter(p => !p.casa)), historialEspn: resumen(pronosticos.filter(p => p.casa)),
+  pronosticos, candidatas: paraCombinar,
 }, null, 1) + '\n');
 console.log(`${proximos.length} partidos próximos, ${pronosticos.filter(p => p.estado === 'pendiente').length} pronósticos abiertos`, prueba);

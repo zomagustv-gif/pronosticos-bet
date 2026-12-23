@@ -1,6 +1,6 @@
 # Pronósticos del día
 
-Página con los pronósticos de fútbol más probables y su cuota en bet365. Datos de football-data.co.uk.
+Página con los pronósticos de fútbol más probables y su cuota en bet365. Datos de football-data.co.uk y del marcador de ESPN (cuotas de DraftKings, orientativas).
 
 - `index.html`: la página.
 - `combinadas.js`: combinadas, importe y simulación de la meta.

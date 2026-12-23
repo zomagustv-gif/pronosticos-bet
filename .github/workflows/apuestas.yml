@@ -18,7 +18,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node --test tools/apuestas/motor.test.mjs
+      - run: node --test tools/apuestas/motor.test.mjs tools/apuestas/espn.test.mjs
       - run: node tools/apuestas/generar.mjs
       - name: Guardar
         run: |
