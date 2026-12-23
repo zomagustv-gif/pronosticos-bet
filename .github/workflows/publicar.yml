@@ -1,0 +1,29 @@
+name: Publicar página
+on:
+  push:
+    branches: [main]
+  workflow_run: # los commits automáticos de datos no disparan "push"
+    workflows: [Actualizar apuestas]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency: pages
+jobs:
+  publicar:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.pub.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: mkdir _site && cp index.html combinadas.js apuestas.json _site/
+      - uses: actions/upload-pages-artifact@v3
+      - id: pub
+        uses: actions/deploy-pages@v4
