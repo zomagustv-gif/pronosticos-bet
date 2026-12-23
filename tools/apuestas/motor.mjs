@@ -1,6 +1,10 @@
 // Lógica pura: leer CSV, probabilidades sin margen, selección, liquidación y backtest.
 
+import { combinadas, TRAMOS } from '../../combinadas.js';
+
 export const REGLAS = { probMin: 0.7, cuotaMin: 1.2, valorMin: -0.04, maxPorDia: 8 };
+// Para combinar hacen falta más partidos: se admite algo menos de probabilidad.
+export const REGLAS_COMBI = { probMin: 0.6, cuotaMin: 1.15, valorMin: -0.04 };
 
 export const LIGAS = {
   SP1: 'LaLiga', SP2: 'LaLiga 2', E0: 'Premier League', E1: 'Championship',
@@ -94,9 +98,9 @@ export function limitarPorDia(lista, max = REGLAS.maxPorDia) {
     .filter(p => (n[p.inicio.slice(0, 10)] = (n[p.inicio.slice(0, 10)] ?? 0) + 1) <= max);
 }
 
-export function pronosticar(filas) {
+export function pronosticar(filas, reglas = REGLAS) {
   return filas.filter(f => LIGAS[f.Div]).flatMap(f => {
-    const o = elegir(f);
+    const o = elegir(f, reglas);
     if (!o) return [];
     const inicio = aInstante(f.Date, f.Time).toISOString();
     return [{
@@ -126,6 +130,19 @@ export function backtest(filas) {
   const jugadas = filas.filter(goles);
   const res = new Map(jugadas.map(f => [`${f.Div}|${f.HomeTeam}|${f.AwayTeam}|${dia(aInstante(f.Date, f.Time))}`, goles(f)]));
   return resumen(limitarPorDia(pronosticar(jugadas)).map(p => liquidar(p, res.get(p.id))));
+}
+
+export const candidatas = (filas, ahora) => pronosticar(filas, REGLAS_COMBI)
+  .filter(p => new Date(p.inicio) > ahora).sort((a, b) => a.inicio.localeCompare(b.inicio));
+
+// Una combinada de cada tramo por día, con los partidos de ese día.
+export function backtestCombinadas(filas) {
+  const jugadas = filas.filter(goles);
+  const res = new Map(jugadas.map(f => [`${f.Div}|${f.HomeTeam}|${f.AwayTeam}|${dia(aInstante(f.Date, f.Time))}`, goles(f)]));
+  const dias = Map.groupBy(pronosticar(jugadas, REGLAS_COMBI), p => p.inicio.slice(0, 10));
+  const todas = [...dias.values()].flatMap(combinadas)
+    .map(c => ({ ...c, estado: c.patas.every(p => acierta(p.tipo, ...res.get(p.id))) ? 'ganada' : 'perdida' }));
+  return Object.fromEntries(TRAMOS.map(t => [t.id, resumen(todas.filter(c => c.id === t.id))]));
 }
 
 // Un pronóstico publicado no se retoca: así el historial es fiel.

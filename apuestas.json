@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T12:26:37.068Z",
+ "actualizado": "2026-12-23T12:29:38.547Z",
  "reglas": {
   "probMin": 0.7,
   "cuotaMin": 1.2,
@@ -7,14 +7,37 @@
   "maxPorDia": 8
  },
  "prueba": {
-  "clave": "[{\"probMin\":0.7,\"cuotaMin\":1.2,\"valorMin\":-0.04,\"maxPorDia\":8},2026,22]",
+  "clave": "[{\"probMin\":0.7,\"cuotaMin\":1.2,\"valorMin\":-0.04,\"maxPorDia\":8},{\"probMin\":0.6,\"cuotaMin\":1.15,\"valorMin\":-0.04},2026,22]",
   "desde": 2023,
   "hasta": 2026,
   "n": 1757,
   "aciertos": 1350,
   "acierto": 0.768,
   "esperado": 0.753,
-  "rentabilidad": 0.003
+  "rentabilidad": 0.003,
+  "combinadas": {
+   "probable": {
+    "n": 422,
+    "aciertos": 252,
+    "acierto": 0.597,
+    "esperado": 0.56,
+    "rentabilidad": 0.038
+   },
+   "media": {
+    "n": 520,
+    "aciertos": 230,
+    "acierto": 0.442,
+    "esperado": 0.442,
+    "rentabilidad": -0.033
+   },
+   "arriesgada": {
+    "n": 388,
+    "aciertos": 101,
+    "acierto": 0.26,
+    "esperado": 0.252,
+    "rentabilidad": -0.027
+   }
+  }
  },
  "historial": null,
  "pronosticos": [
@@ -31,6 +54,20 @@
    "valor": -0.023,
    "estado": "pendiente",
    "publicado": "2026-12-23T12:22:35.773Z"
+  }
+ ],
+ "candidatas": [
+  {
+   "id": "SC2|Ross County|Montrose|2026-12-23",
+   "div": "SC2",
+   "liga": "League One (Escocia)",
+   "local": "Ross County",
+   "visitante": "Montrose",
+   "inicio": "2026-12-23T19:45:00.000Z",
+   "tipo": "+2.5",
+   "prob": 0.757,
+   "cuota": 1.29,
+   "valor": -0.023
   }
  ]
 }

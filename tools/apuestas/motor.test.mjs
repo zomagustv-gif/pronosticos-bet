@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { leerCSV, aInstante, sinMargen, elegir, acierta, actualizar, backtest } from './motor.mjs';
+import { combinadas, importe, simular } from '../../combinadas.js';
 
 const CAB = 'Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,B365H,B365D,B365A,AvgH,AvgD,AvgA,B365>2.5,B365<2.5,Avg>2.5,Avg<2.5';
 const csv = (...l) => leerCSV('\uFEFF' + [CAB, ...l].join('\r\n') + '\r\n,,,,\r\n');
@@ -42,4 +43,25 @@ test('backtest calcula la rentabilidad', () => {
   const r = backtest(csv(FAV('2,0'), FAV('0,1').replace('Madrid', 'Betis')));
   assert.equal(r.acierto, 0.5);
   assert.equal(r.rentabilidad, -0.32);
+});
+test('combinadas: multiplican, no repiten partido y respetan el tramo', () => {
+  const c = [[.7, 1.4], [.65, 1.5], [.75, 1.3], [.6, 1.62], [.8, 1.2]].map(([prob, cuota], i) => ({ id: i, prob, cuota, valor: prob * cuota - 1 }));
+  const r = combinadas(c);
+  assert.equal(r.length, 3);
+  for (const x of r) {
+    assert.ok(x.cuota >= x.min && x.cuota < x.max && x.patas.length >= 2 && x.patas.length <= 4);
+    assert.equal(new Set(x.patas.map(p => p.id)).size, x.patas.length);
+    assert.ok(Math.abs(x.prob - x.patas.reduce((a, p) => a * p.prob, 1)) < 1e-12);
+  }
+  assert.deepEqual(combinadas(c.slice(0, 1)), []);
+});
+test('importe: tope del porcentaje y nunca más de lo necesario', () => {
+  assert.deepEqual(importe(100, 200, 3, 0.03), { deUnaVez: 50, posible: true, maximo: 3 });
+  assert.equal(importe(100, 101, 3, 0.1).maximo, 0.5);
+  assert.equal(importe(100, 1000, 3, 0.1).posible, false);
+});
+test('simulación: apuesta justa a doblar ronda el 50 %, y con ventaja de la casa baja', () => {
+  const b = { dinero: 100, meta: 200, cuota: 2, fraccion: 1 };
+  assert.ok(Math.abs(simular({ ...b, prob: 0.5 }).llega - 0.5) < 0.03);
+  assert.ok(simular({ ...b, prob: 0.45, fraccion: 0.1 }).llega < 0.4);
 });

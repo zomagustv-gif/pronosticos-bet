@@ -35,6 +35,13 @@ th,td{text-align:left;padding:.55rem .5rem .55rem 0;border-bottom:1px solid var(
 th{color:var(--muted);font-weight:600}
 a{color:var(--ac)}
 footer{margin-top:2.5rem;border-top:1px solid var(--line);padding-top:1rem}
+.campos{display:grid;grid-template-columns:repeat(2,1fr);gap:.75rem}
+.campos label{display:block;border:0;padding:0}
+.campos label:last-child{grid-column:1/-1}
+.campos input,.campos select{display:block;width:100%;margin-top:.25rem}
+select{font:inherit;min-height:44px;padding:.4rem .6rem;border:1px solid var(--muted);border-radius:8px;background:var(--bg);color:var(--ink)}
+.patas{list-style:none;margin:.75rem 0;padding:0}
+.patas li{padding:.5rem 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -42,18 +49,31 @@ footer{margin-top:2.5rem;border-top:1px solid var(--line);padding-top:1rem}
 <h1>Pronósticos del día</h1>
 <p class="sub" id="fecha" role="status">Cargando…</p>
 <div class="aviso"><strong>Muy probable no es seguro.</strong> <span id="dato">Ninguna apuesta está garantizada y a la larga la casa tiene ventaja.</span></div>
+<h2>Combinadas para tu meta</h2>
+<form class="p" id="plan">
+<div class="campos">
+<label>Dinero disponible (€)<input id="dinero" inputmode="decimal" autocomplete="off" placeholder="100"></label>
+<label>Meta (€)<input id="meta" inputmode="decimal" autocomplete="off" placeholder="150"></label>
+<label>Cuánto arriesgar en cada apuesta<select id="riesgo"><option value="0.02">Prudente: 2 % de tu dinero</option><option value="0.05">Medio: 5 % de tu dinero</option><option value="0.1">Alto: 10 % de tu dinero</option></select></label>
+</div>
+<p id="planmsg" role="status"></p>
+</form>
+<div id="combis"></div>
+<h2>Apuestas sueltas</h2>
 <div id="lista"></div>
 <section id="hist" hidden><h2>Resultados publicados</h2><p id="hres"></p>
 <div class="tabla"><table><thead><tr><th>Partido</th><th>Apuesta</th><th>Cuota</th><th>Resultado</th></tr></thead><tbody id="filas"></tbody></table></div></section>
 <h2>Cómo se eligen</h2>
 <p id="metodo"></p>
 <p>La cuota de bet365 es la que publicó la fuente y puede haber cambiado. Escribe la que ves tú para saber si aún compensa.</p>
+<p>Cada combinada junta de dos a cuatro partidos distintos. Para que salga tienen que acertarse todos. Cuantos más partidos, más paga y más difícil es.</p>
 <footer class="sub">
 <p>Solo mayores de 18 años. Juega únicamente dinero que puedas perder. Si el juego te preocupa, tienes información y ayuda en <a href="https://www.jugarbien.es">jugarbien.es</a>.</p>
 <p>Datos: <a href="https://football-data.co.uk">football-data.co.uk</a>. Página sin relación con bet365. No realiza apuestas.</p>
 </footer>
 </main>
-<script>
+<script type="module">
+import {combinadas,importe,simular} from './combinadas.js';
 const $=id=>document.getElementById(id);
 const el=(t,txt,cls)=>{const e=document.createElement(t);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e};
 const TZ='Europe/Madrid';
@@ -80,7 +100,56 @@ function tarjeta(p){
     o.className=v>=0?'si':'no'};
   i.oninput=calc;calc();l.append(i,o);a.append(dl,l);return a}
 
+// --- Combinadas y meta ---
+let datos=null;
+const eur=x=>x.toLocaleString('es-ES',{style:'currency',currency:'EUR'});
+const leer=t=>{t=t.trim().replace(/[€\s]/g,'');if(!t)return null;
+  if(t.includes(','))t=t.replace(/\./g,'').replace(',','.');else if(/^\d{1,3}(\.\d{3})+$/.test(t))t=t.replace(/\./g,'');
+  return /^\d+(\.\d+)?$/.test(t)?Number(t):NaN};
+const pctS=x=>x>0&&x<.01?'menos del 1 %':x>.99&&x<1?'más del 99 %':pct(x);
+const conEl=x=>(/^\d/.test(pctS(x))?'el ':'')+pctS(x);
+const planCampos=['dinero','meta','riesgo'];
+try{const g=JSON.parse(localStorage.getItem('plan')||'{}');for(const k of planCampos)if(typeof g[k]==='string'&&g[k])$(k).value=g[k]}catch{}
+$('plan').onsubmit=e=>e.preventDefault();
+$('plan').oninput=()=>{try{localStorage.setItem('plan',JSON.stringify(Object.fromEntries(planCampos.map(k=>[k,$(k).value]))))}catch{}planificar()};
+
+function planificar(){
+  const dinero=leer($('dinero').value),meta=leer($('meta').value),f=Number($('riesgo').value);
+  const ok=dinero>=1&&meta>dinero;
+  $('planmsg').textContent=dinero===null||meta===null?'Pon tu dinero y tu meta para ver cuánto meter. Se guardan solo en este dispositivo.'
+    :!(dinero>=1)?'Escribe tu dinero disponible: un número de 1 € o más.'
+    :!ok?'La meta tiene que ser mayor que tu dinero disponible.'
+    :`Pasar de ${eur(dinero)} a ${eur(meta)} no es fácil: aun sin ventaja de la casa, se consigue como mucho ${conEl(dinero/meta)} de las veces. No subas la apuesta para recuperar pérdidas.`;
+  if(!datos)return;
+  const vivas=(datos.candidatas??[]).filter(p=>new Date(p.inicio)>Date.now());
+  const cs=combinadas(vivas),C=$('combis');C.replaceChildren();
+  if(!cs.length){C.append(el('p',vivas.length<2?`Ahora no se puede hacer ninguna combinada: hacen falta al menos dos partidos que cumplan los requisitos y hay ${vivas.length}. Suele haber más de cara al fin de semana.`:'Ninguna combinación de los partidos disponibles da una cuota adecuada.'));return}
+  for(const c of cs)C.append(tarjetaCombi(c,ok?{dinero,meta,f}:null))}
+
+function tarjetaCombi(c,plan){
+  const a=el('article',null,'p');
+  a.append(el('h3',`${c.nombre}: ${c.patas.length} partidos`));
+  const ul=el('ul',null,'patas');
+  for(const p of [...c.patas].sort((x,y)=>x.inicio.localeCompare(y.inicio))){
+    const li=el('li');li.append(el('div',apuesta(p),'ap'),el('div',`${p.local} – ${p.visitante} · cuota ${num(p.cuota)}`),el('div',`${fdia(p.inicio)}, ${hora(p.inicio)} · ${p.liga}`,'meta'));ul.append(li)}
+  a.append(ul);
+  const dl=el('dl');
+  const m=plan&&importe(plan.dinero,plan.meta,c.cuota,plan.f);
+  for(const [k,v] of [['Sale',pct(c.prob)],['Cuota total',num(c.cuota)],['Mete como máximo',m?eur(m.maximo):'—']]){const d=el('div');d.append(el('dt',k),el('dd',v));dl.append(d)}
+  a.append(dl);
+  if(m){
+    const s=simular({...plan,fraccion:plan.f,prob:c.prob,cuota:c.cuota});
+    a.append(el('p',`Si sale, tendrás ${eur(plan.dinero+m.maximo*(c.cuota-1))}. Si falla, te quedarán ${eur(plan.dinero-m.maximo)}.`));
+    a.append(el('p',`Repitiendo apuestas como esta (hasta 200), llegarías a ${eur(plan.meta)} ${conEl(s.llega)} de las veces y acabarías perdiendo dinero ${conEl(s.pierde)}.`));
+    a.append(el('p',m.posible?`Para llegar de una sola vez harían falta ${eur(m.deUnaVez)}, el ${pct(m.deUnaVez/plan.dinero)} de tu dinero, y fallaría el ${pct(1-c.prob)} de las veces. No es recomendable.`:'Ni metiendo todo tu dinero llegarías a la meta con esta sola apuesta.','meta'));
+  }
+  if(c.valor<0)a.append(el('p',`A estas cuotas la casa tiene ventaja: −${num(-c.valor*100,1)} € esperados por cada 100 €. Lo más rentable es no apostar.`,'no'));
+  const t=datos.prueba?.combinadas?.[c.id];
+  if(t)a.append(el('p',`En la prueba con temporadas pasadas, este tipo acertó ${t.aciertos} de ${t.n} (${pct(t.acierto)}).`,'meta'));
+  return a}
+
 function pintar(d){
+  datos=d;planificar();
   const viejo=Date.now()-new Date(d.actualizado)>36*36e5;
   $('fecha').textContent=`Actualizado el ${fdia(d.actualizado)} a las ${hora(d.actualizado)}`+(viejo?'. Atención: los datos llevan más de un día sin actualizarse.':'');
   const t=d.prueba,r=d.reglas;
@@ -88,7 +157,7 @@ function pintar(d){
   $('metodo').textContent=`La probabilidad sale de la cuota media de muchas casas, quitándoles su margen. Se publican las apuestas con al menos un ${pct(r.probMin)} de probabilidad, cuota de bet365 de ${num(r.cuotaMin)} o más y un precio cercano al justo. Como mucho, una por partido y ${r.maxPorDia} al día. Lo publicado no se modifica después.`;
   const ab=d.pronosticos.filter(p=>p.estado==='pendiente'&&new Date(p.inicio)>Date.now());
   const L=$('lista');L.replaceChildren();
-  if(!ab.length){L.append(el('h2','Hoy no hay pronósticos'),el('p','Ningún partido próximo cumple los requisitos. Es mejor no apostar que forzar una apuesta.'))}
+  if(!ab.length){L.append(el('h2','No hay apuestas sueltas ahora'),el('p','Ningún partido próximo cumple los requisitos. Es mejor no apostar que forzar una apuesta.'))}
   let g='';for(const p of ab){const f=fdia(p.inicio);if(f!==g){L.append(el('h2',f));g=f}L.append(tarjeta(p))}
   const h=d.pronosticos.filter(p=>p.estado!=='pendiente').reverse();
   $('hist').hidden=!h.length;
@@ -111,7 +180,7 @@ async function cargar(){
   if(d.actualizado!==ultimo){ultimo=d.actualizado;pintar(d)}
 }
 cargar();setInterval(cargar,10*60e3);
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)cargar()});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){planificar();cargar()}});
 </script>
 </body>
 </html>

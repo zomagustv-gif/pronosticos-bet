@@ -1,6 +1,6 @@
 // Descarga datos de football-data.co.uk y actualiza apuestas.json. Uso: node tools/apuestas/generar.mjs
 import { readFile, writeFile } from 'node:fs/promises';
-import { LIGAS, REGLAS, leerCSV, actualizar, backtest, resumen } from './motor.mjs';
+import { LIGAS, REGLAS, REGLAS_COMBI, leerCSV, actualizar, backtest, backtestCombinadas, candidatas, resumen } from './motor.mjs';
 
 const BASE = 'https://football-data.co.uk';
 const SALIDA = new URL('../../apuestas.json', import.meta.url);
@@ -44,18 +44,18 @@ const [proximos, actual] = await Promise.all([bajar('fixtures.csv'), temporada(i
 if (!actual.length) throw new Error('Sin resultados de la temporada actual: no se toca apuestas.json');
 
 // Las temporadas cerradas no cambian: solo se recalculan si cambian las reglas o el año.
-const clave = JSON.stringify([REGLAS, inicioTemp, Object.keys(LIGAS).length]);
+const clave = JSON.stringify([REGLAS, REGLAS_COMBI, inicioTemp, Object.keys(LIGAS).length]);
 let prueba = previo?.prueba;
 if (prueba?.clave !== clave) {
   const cerradas = [];
   for (const a of [inicioTemp - 3, inicioTemp - 2, inicioTemp - 1]) cerradas.push(...await temporada(a));
   const r = backtest(cerradas);
-  prueba = r ? { clave, desde: inicioTemp - 3, hasta: inicioTemp, ...r } : null;
+  prueba = r ? { clave, desde: inicioTemp - 3, hasta: inicioTemp, ...r, combinadas: backtestCombinadas(cerradas) } : null;
 }
 
 const pronosticos = actualizar(previo, proximos, actual, ahora);
 await writeFile(SALIDA, JSON.stringify({
   actualizado: ahora.toISOString(), reglas: REGLAS, prueba,
-  historial: resumen(pronosticos), pronosticos,
+  historial: resumen(pronosticos), pronosticos, candidatas: candidatas(proximos, ahora),
 }, null, 1) + '\n');
 console.log(`${proximos.length} partidos próximos, ${pronosticos.filter(p => p.estado === 'pendiente').length} pronósticos abiertos`, prueba);

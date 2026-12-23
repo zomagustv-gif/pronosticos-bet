@@ -3,6 +3,7 @@
 Página con los pronósticos de fútbol más probables y su cuota en bet365. Datos de football-data.co.uk.
 
 - `index.html`: la página.
+- `combinadas.js`: combinadas, importe y simulación de la meta.
 - `apuestas.json`: pronósticos e historial, generado automáticamente.
 - `tools/apuestas/`: selección y pruebas. `node tools/apuestas/generar.mjs` actualiza los datos.
 - `.github/workflows/apuestas.yml`: actualización automática tres veces al día.
