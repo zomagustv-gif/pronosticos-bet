@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T16:37:49.811Z",
+ "actualizado": "2026-12-24T23:04:59.141Z",
  "reglas": {
   "probMin": 0.7,
   "cuotaMin": 1.2,
@@ -393,6 +393,23 @@
    "publicado": "2026-12-23T12:41:11.938Z"
   },
   {
+   "id": "espn|401874419",
+   "div": "football/college-football",
+   "deporte": "Fútbol americano",
+   "liga": "NCAA",
+   "local": "North Carolina Tar Heels",
+   "visitante": "Illinois Fighting Illini",
+   "inicio": "2026-12-26T20:30:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "1",
+   "prob": 0.703,
+   "cuota": 1.39,
+   "valor": -0.024,
+   "ruta": "football/college-football",
+   "estado": "pendiente",
+   "publicado": "2026-12-24T23:04:59.141Z"
+  },
+  {
    "id": "espn|401873145",
    "div": "football/nfl",
    "deporte": "Fútbol americano",
@@ -503,9 +520,9 @@
    "inicio": "2026-12-25T00:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.624,
-   "cuota": 1.56,
-   "valor": -0.029,
+   "prob": 0.687,
+   "cuota": 1.42,
+   "valor": -0.025,
    "ruta": "football/college-football"
   },
   {
@@ -518,8 +535,8 @@
    "inicio": "2026-12-25T01:15:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.735,
-   "cuota": 1.33,
+   "prob": 0.733,
+   "cuota": 1.34,
    "valor": -0.021,
    "ruta": "football/nfl"
   },
@@ -533,9 +550,9 @@
    "inicio": "2026-12-25T17:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.62,
-   "cuota": 1.56,
-   "valor": -0.029,
+   "prob": 0.666,
+   "cuota": 1.46,
+   "valor": -0.025,
    "ruta": "basketball/nba"
   },
   {
@@ -548,7 +565,7 @@
    "inicio": "2026-12-25T18:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.614,
+   "prob": 0.615,
    "cuota": 1.58,
    "valor": -0.029,
    "ruta": "football/nfl"
@@ -563,9 +580,9 @@
    "inicio": "2026-12-25T19:30:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.681,
-   "cuota": 1.43,
-   "valor": -0.025,
+   "prob": 0.679,
+   "cuota": 1.44,
+   "valor": -0.024,
    "ruta": "basketball/nba"
   },
   {
@@ -593,9 +610,9 @@
    "inicio": "2026-12-26T01:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.664,
-   "cuota": 1.47,
-   "valor": -0.025,
+   "prob": 0.675,
+   "cuota": 1.44,
+   "valor": -0.024,
    "ruta": "basketball/nba"
   },
   {
@@ -608,9 +625,9 @@
    "inicio": "2026-12-26T01:15:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.653,
-   "cuota": 1.49,
-   "valor": -0.026,
+   "prob": 0.659,
+   "cuota": 1.48,
+   "valor": -0.025,
    "ruta": "football/nfl"
   },
   {
@@ -914,6 +931,21 @@
    "valor": -0.027
   },
   {
+   "id": "espn|401879196",
+   "div": "E0",
+   "deporte": "Fútbol",
+   "liga": "Premier League",
+   "local": "Ipswich Town",
+   "visitante": "Brentford",
+   "inicio": "2026-12-26T15:00:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "+2.5",
+   "prob": 0.605,
+   "cuota": 1.59,
+   "valor": -0.039,
+   "ruta": "soccer/eng.1"
+  },
+  {
    "id": "espn|401879680",
    "div": "E1",
    "deporte": "Fútbol",
@@ -977,9 +1009,9 @@
    "inicio": "2026-12-26T19:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.654,
-   "cuota": 1.49,
-   "valor": -0.027,
+   "prob": 0.668,
+   "cuota": 1.46,
+   "valor": -0.026,
    "ruta": "football/college-football"
   },
   {
@@ -1016,8 +1048,8 @@
    "inicio": "2026-12-26T20:30:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.697,
-   "cuota": 1.4,
+   "prob": 0.703,
+   "cuota": 1.39,
    "valor": -0.024,
    "ruta": "football/college-football"
   },
@@ -1031,8 +1063,8 @@
    "inicio": "2026-12-26T21:30:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.78,
-   "cuota": 1.26,
+   "prob": 0.785,
+   "cuota": 1.25,
    "valor": -0.018,
    "ruta": "football/nfl"
   },
@@ -1214,9 +1246,9 @@
    "inicio": "2026-12-27T18:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.718,
-   "cuota": 1.36,
-   "valor": -0.021,
+   "prob": 0.725,
+   "cuota": 1.35,
+   "valor": -0.022,
    "ruta": "football/nfl"
   },
   {
@@ -1229,9 +1261,9 @@
    "inicio": "2026-12-27T18:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.66,
+   "prob": 0.659,
    "cuota": 1.48,
-   "valor": -0.026,
+   "valor": -0.025,
    "ruta": "football/nfl"
   },
   {
@@ -1256,8 +1288,8 @@
    "inicio": "2026-12-27T21:25:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.627,
-   "cuota": 1.55,
+   "prob": 0.622,
+   "cuota": 1.56,
    "valor": -0.029,
    "ruta": "football/nfl"
   },
@@ -1271,9 +1303,9 @@
    "inicio": "2026-12-28T01:20:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.653,
+   "prob": 0.654,
    "cuota": 1.49,
-   "valor": -0.026,
+   "valor": -0.025,
    "ruta": "football/nfl"
   },
   {
