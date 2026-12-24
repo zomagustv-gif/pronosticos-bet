@@ -1,9 +1,7 @@
 name: Actualizar apuestas
 on:
   schedule: # UTC
-    - cron: '23 8 * * *'
-    - cron: '23 15 * * *'
-    - cron: '53 22 * * *'
+    - cron: '23 */3 * * *' # GitHub se salta o retrasa algunas
   workflow_dispatch:
 permissions:
   contents: write

@@ -83,6 +83,9 @@ const num=(x,d=2)=>x.toLocaleString('es-ES',{minimumFractionDigits:d,maximumFrac
 const pct=(x,d=0)=>num(x*100,d)+' %';
 const fdia=i=>new Date(i).toLocaleDateString('es-ES',{timeZone:TZ,weekday:'long',day:'numeric',month:'long'});
 const hora=i=>new Date(i).toLocaleTimeString('es-ES',{timeZone:TZ,hour:'2-digit',minute:'2-digit'});
+// Los partidos de madrugada (antes de las 6) van con la noche anterior.
+const jornada=i=>fdia(new Date(i).getTime()-6*36e5);
+const hm=i=>hora(i)+(jornada(i)!==fdia(i)?' del '+new Date(i).toLocaleDateString('es-ES',{timeZone:TZ,weekday:'long'}):'');
 const apuesta=p=>({'1':'Gana '+p.local,'2':'Gana '+p.visitante,})[p.tipo]??`${p.tipo[0]==='+'?'Más':'Menos'} de ${p.tipo.slice(1).replace('.',',')} goles`;
 const sitio=p=>(p.deporte&&p.deporte!=='Fútbol'?p.deporte+' · ':'')+p.liga;
 const nota=p=>p.deporte&&p.deporte!=='Fútbol'?' (prórroga incluida)':'';
@@ -90,7 +93,7 @@ const balance=r=>r<0?`se perdieron ${num(-r*100)} € por cada 100 € apostados
 
 function tarjeta(p){
   const a=el('article',null,'p');
-  a.append(el('div',`${hora(p.inicio)} · ${sitio(p)}`,'meta'),el('h3',`${p.local} – ${p.visitante}`),el('div',apuesta(p)+nota(p),'ap'));
+  a.append(el('div',`${hm(p.inicio)} · ${sitio(p)}`,'meta'),el('h3',`${p.local} – ${p.visitante}`),el('div',apuesta(p)+nota(p),'ap'));
   const dl=el('dl');
   for(const [k,v] of [['Probabilidad',pct(p.prob)],[p.casa?'Cuota orientativa':'Cuota bet365',num(p.cuota)],['Compensa desde',num(Math.ceil(100/p.prob)/100)]]){
     const d=el('div');d.append(el('dt',k),el('dd',v));dl.append(d)}
@@ -142,7 +145,7 @@ function tarjetaCombi(c,plan){
   a.append(el('h3',`${c.nombre}: ${c.patas.length} partidos`));
   const ul=el('ul',null,'patas');
   for(const p of [...c.patas].sort((x,y)=>x.inicio.localeCompare(y.inicio))){
-    const li=el('li');li.append(el('div',apuesta(p),'ap'),el('div',`${p.local} – ${p.visitante} · cuota ${num(p.cuota)}`),el('div',`${fdia(p.inicio)}, ${hora(p.inicio)} · ${sitio(p)}${p.casa?' · cuota orientativa':''}`,'meta'));ul.append(li)}
+    const li=el('li');li.append(el('div',apuesta(p),'ap'),el('div',`${p.local} – ${p.visitante} · cuota ${num(p.cuota)}`),el('div',`${jornada(p.inicio)}, ${hm(p.inicio)} · ${sitio(p)}${p.casa?' · cuota orientativa':''}`,'meta'));ul.append(li)}
   a.append(ul);
   const otra=c.patas.some(p=>p.casa);
   const l=el('label',otra?'Cuota total en bet365':'Cuota total que ves ahora'),i=el('input'),err=el('output'),cuerpo=el('div');
@@ -187,13 +190,15 @@ function pintar(d){
   const ab=d.pronosticos.filter(p=>p.estado==='pendiente'&&vale(p)&&new Date(p.inicio)>Date.now());
   const L=$('lista');L.replaceChildren();
   if(!ab.length){L.append(el('h2','No hay apuestas sueltas ahora'),el('p','Ningún partido próximo cumple los requisitos. Es mejor no apostar que forzar una apuesta.'))}
-  let g='';for(const p of ab){const f=fdia(p.inicio);if(f!==g){L.append(el('h2',f));g=f}L.append(tarjeta(p))}
+  const hoy=jornada(Date.now());
+  if(ab.length&&jornada(ab[0].inicio)!==hoy)L.append(el('h2',`Hoy, ${hoy}`),el('p','Hoy no queda ningún partido que cumpla los requisitos. Es mejor esperar que forzar una apuesta. Lo siguiente es:'));
+  let g='';for(const p of ab){const f=(jornada(p.inicio)===hoy?'Hoy, ':'')+jornada(p.inicio);if(f!==g){L.append(el('h2',f));g=f}L.append(tarjeta(p))}
   const h=d.pronosticos.filter(p=>p.estado!=='pendiente').reverse();
   $('hist').hidden=!h.length;
   const lin=(n,r)=>r?`${n}: ${r.aciertos} de ${r.n} acertadas (${pct(r.acierto)}); ${balance(r.rentabilidad)}. `:'';
   $('hres').textContent=lin('Con cuota de bet365',d.historial)+lin('Con cuota orientativa',d.historialEspn);
   $('filas').replaceChildren(...h.slice(0,50).map(p=>{const tr=el('tr'),m=el('td',`${p.local} – ${p.visitante}`);
-    m.append(el('div',fdia(p.inicio),'meta'));
+    m.append(el('div',jornada(p.inicio),'meta'));
     tr.append(m,el('td',apuesta(p)),el('td',num(p.cuota)),el('td',p.estado==='anulada'?'Anulada':`${p.estado==='ganada'?'Acertada':'Fallada'} (${p.marcador})`,p.estado==='ganada'?'si':p.estado==='perdida'?'no':''));return tr}))}
 
 // La copia de GitHub puede ir por delante de la web publicada: se usa la más reciente.
