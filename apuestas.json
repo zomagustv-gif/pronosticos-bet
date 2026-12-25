@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T06:27:14.817Z",
+ "actualizado": "2026-12-25T16:41:32.956Z",
  "reglas": {
   "probMin": 0.7,
   "cuotaMin": 1.2,
@@ -538,9 +538,9 @@
    "inicio": "2026-12-25T17:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.655,
-   "cuota": 1.49,
-   "valor": -0.026,
+   "prob": 0.631,
+   "cuota": 1.54,
+   "valor": -0.028,
    "ruta": "basketball/nba"
   },
   {
@@ -553,9 +553,9 @@
    "inicio": "2026-12-25T18:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.607,
-   "cuota": 1.6,
-   "valor": -0.029,
+   "prob": 0.625,
+   "cuota": 1.56,
+   "valor": -0.028,
    "ruta": "football/nfl"
   },
   {
@@ -568,8 +568,8 @@
    "inicio": "2026-12-25T19:30:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.679,
-   "cuota": 1.44,
+   "prob": 0.68,
+   "cuota": 1.43,
    "valor": -0.024,
    "ruta": "basketball/nba"
   },
@@ -598,9 +598,9 @@
    "inicio": "2026-12-26T01:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.663,
-   "cuota": 1.47,
-   "valor": -0.026,
+   "prob": 0.631,
+   "cuota": 1.54,
+   "valor": -0.028,
    "ruta": "basketball/nba"
   },
   {
@@ -613,9 +613,9 @@
    "inicio": "2026-12-26T01:15:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.657,
-   "cuota": 1.48,
-   "valor": -0.026,
+   "prob": 0.648,
+   "cuota": 1.5,
+   "valor": -0.027,
    "ruta": "football/nfl"
   },
   {
@@ -1051,9 +1051,9 @@
    "inicio": "2026-12-26T20:30:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.703,
-   "cuota": 1.39,
-   "valor": -0.024,
+   "prob": 0.713,
+   "cuota": 1.37,
+   "valor": -0.023,
    "ruta": "football/college-football"
   },
   {
@@ -1066,8 +1066,8 @@
    "inicio": "2026-12-26T21:30:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.781,
-   "cuota": 1.26,
+   "prob": 0.784,
+   "cuota": 1.25,
    "valor": -0.018,
    "ruta": "football/nfl"
   },
@@ -1255,6 +1255,21 @@
    "valor": -0.011
   },
   {
+   "id": "espn|401879195",
+   "div": "E0",
+   "deporte": "Fútbol",
+   "liga": "Premier League",
+   "local": "Manchester United",
+   "visitante": "Nottingham Forest",
+   "inicio": "2026-12-27T16:30:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "+2.5",
+   "prob": 0.601,
+   "cuota": 1.61,
+   "valor": -0.035,
+   "ruta": "soccer/eng.1"
+  },
+  {
    "id": "espn|401873148",
    "div": "football/nfl",
    "deporte": "Fútbol americano",
@@ -1264,7 +1279,7 @@
    "inicio": "2026-12-27T18:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.724,
+   "prob": 0.725,
    "cuota": 1.35,
    "valor": -0.021,
    "ruta": "football/nfl"
@@ -1281,7 +1296,7 @@
    "tipo": "2",
    "prob": 0.659,
    "cuota": 1.48,
-   "valor": -0.025,
+   "valor": -0.026,
    "ruta": "football/nfl"
   },
   {
@@ -1321,9 +1336,9 @@
    "inicio": "2026-12-28T01:20:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.653,
+   "prob": 0.654,
    "cuota": 1.49,
-   "valor": -0.026,
+   "valor": -0.025,
    "ruta": "football/nfl"
   },
   {
@@ -1363,8 +1378,8 @@
    "inicio": "2026-12-29T01:15:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.716,
-   "cuota": 1.37,
+   "prob": 0.717,
+   "cuota": 1.36,
    "valor": -0.022,
    "ruta": "football/nfl"
   }
