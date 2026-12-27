@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T10:30:52.635Z",
+ "actualizado": "2026-12-27T18:08:21.832Z",
  "reglas": {
   "probMin": 0.7,
   "cuotaMin": 1.2,
@@ -47,11 +47,11 @@
   "rentabilidad": -0.33
  },
  "historialEspn": {
-  "n": 18,
+  "n": 19,
   "aciertos": 11,
-  "acierto": 0.611,
-  "esperado": 0.756,
-  "rentabilidad": -0.216
+  "acierto": 0.579,
+  "esperado": 0.754,
+  "rentabilidad": -0.257
  },
  "pronosticos": [
   {
@@ -522,8 +522,9 @@
    "cuota": 1.34,
    "valor": -0.034,
    "ruta": "soccer/bel.1",
-   "estado": "pendiente",
-   "publicado": "2026-12-24T07:30:20.654Z"
+   "estado": "perdida",
+   "publicado": "2026-12-24T07:30:20.654Z",
+   "marcador": "0-1"
   },
   {
    "id": "espn|401873148",
@@ -662,6 +663,20 @@
    "publicado": "2026-12-27T10:30:52.635Z"
   },
   {
+   "id": "EC|Fylde|Gateshead|2026-12-28",
+   "div": "EC",
+   "liga": "National League",
+   "local": "Fylde",
+   "visitante": "Gateshead",
+   "inicio": "2026-12-28T15:00:00.000Z",
+   "tipo": "1",
+   "prob": 0.724,
+   "cuota": 1.36,
+   "valor": -0.016,
+   "estado": "pendiente",
+   "publicado": "2026-12-27T18:08:21.832Z"
+  },
+  {
    "id": "P1|Porto|Nacional|2026-12-28",
    "div": "P1",
    "liga": "Liga Portugal",
@@ -780,99 +795,6 @@
  ],
  "candidatas": [
   {
-   "id": "SC0|Hearts|Hibernian|2026-12-27",
-   "div": "SC0",
-   "liga": "Premiership (Escocia)",
-   "local": "Hearts",
-   "visitante": "Hibernian",
-   "inicio": "2026-12-27T12:00:00.000Z",
-   "tipo": "1",
-   "prob": 0.618,
-   "cuota": 1.57,
-   "valor": -0.03
-  },
-  {
-   "id": "B1|Anderlecht|St Truiden|2026-12-27",
-   "div": "B1",
-   "liga": "Pro League (Bélgica)",
-   "local": "Anderlecht",
-   "visitante": "St Truiden",
-   "inicio": "2026-12-27T12:30:00.000Z",
-   "tipo": "+2.5",
-   "prob": 0.63,
-   "cuota": 1.53,
-   "valor": -0.036
-  },
-  {
-   "id": "E0|Coventry|Chelsea|2026-12-27",
-   "div": "E0",
-   "liga": "Premier League",
-   "local": "Coventry",
-   "visitante": "Chelsea",
-   "inicio": "2026-12-27T14:00:00.000Z",
-   "tipo": "+2.5",
-   "prob": 0.637,
-   "cuota": 1.53,
-   "valor": -0.026
-  },
-  {
-   "id": "B1|Genk|Lommel SK|2026-12-27",
-   "div": "B1",
-   "liga": "Pro League (Bélgica)",
-   "local": "Genk",
-   "visitante": "Lommel SK",
-   "inicio": "2026-12-27T15:00:00.000Z",
-   "tipo": "1",
-   "prob": 0.717,
-   "cuota": 1.38,
-   "valor": -0.011
-  },
-  {
-   "id": "espn|401873148",
-   "div": "football/nfl",
-   "deporte": "Fútbol americano",
-   "liga": "NFL",
-   "local": "New Orleans Saints",
-   "visitante": "Arizona Cardinals",
-   "inicio": "2026-12-27T18:00:00.000Z",
-   "casa": "DraftKings",
-   "tipo": "1",
-   "prob": 0.761,
-   "cuota": 1.29,
-   "valor": -0.019,
-   "ruta": "football/nfl"
-  },
-  {
-   "id": "espn|401873150",
-   "div": "football/nfl",
-   "deporte": "Fútbol americano",
-   "liga": "NFL",
-   "local": "Miami Dolphins",
-   "visitante": "Los Angeles Chargers",
-   "inicio": "2026-12-27T18:00:00.000Z",
-   "casa": "DraftKings",
-   "tipo": "2",
-   "prob": 0.661,
-   "cuota": 1.47,
-   "valor": -0.025,
-   "ruta": "football/nfl"
-  },
-  {
-   "id": "espn|401873146",
-   "div": "football/nfl",
-   "deporte": "Fútbol americano",
-   "liga": "NFL",
-   "local": "Atlanta Falcons",
-   "visitante": "Tampa Bay Buccaneers",
-   "inicio": "2026-12-27T18:00:00.000Z",
-   "casa": "DraftKings",
-   "tipo": "2",
-   "prob": 0.626,
-   "cuota": 1.55,
-   "valor": -0.028,
-   "ruta": "football/nfl"
-  },
-  {
    "id": "E0|Crystal Palace|Arsenal|2026-12-27",
    "div": "E0",
    "liga": "Premier League",
@@ -885,21 +807,6 @@
    "valor": -0.008
   },
   {
-   "id": "espn|401910196",
-   "div": "basketball/nba",
-   "deporte": "Baloncesto",
-   "liga": "NBA",
-   "local": "Cleveland Cavaliers",
-   "visitante": "Washington Wizards",
-   "inicio": "2026-12-27T23:00:00.000Z",
-   "casa": "DraftKings",
-   "tipo": "1",
-   "prob": 0.823,
-   "cuota": 1.2,
-   "valor": -0.016,
-   "ruta": "basketball/nba"
-  },
-  {
    "id": "espn|401910198",
    "div": "basketball/nba",
    "deporte": "Baloncesto",
@@ -909,9 +816,24 @@
    "inicio": "2026-12-27T23:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.826,
-   "cuota": 1.19,
-   "valor": -0.016,
+   "prob": 0.801,
+   "cuota": 1.23,
+   "valor": -0.017,
+   "ruta": "basketball/nba"
+  },
+  {
+   "id": "espn|401910196",
+   "div": "basketball/nba",
+   "deporte": "Baloncesto",
+   "liga": "NBA",
+   "local": "Cleveland Cavaliers",
+   "visitante": "Washington Wizards",
+   "inicio": "2026-12-27T23:00:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "1",
+   "prob": 0.784,
+   "cuota": 1.25,
+   "valor": -0.018,
    "ruta": "basketball/nba"
   },
   {
@@ -924,9 +846,9 @@
    "inicio": "2026-12-27T23:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.777,
-   "cuota": 1.26,
-   "valor": -0.019,
+   "prob": 0.783,
+   "cuota": 1.25,
+   "valor": -0.018,
    "ruta": "basketball/nba"
   },
   {
@@ -939,9 +861,9 @@
    "inicio": "2026-12-27T23:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.733,
-   "cuota": 1.34,
-   "valor": -0.021,
+   "prob": 0.764,
+   "cuota": 1.28,
+   "valor": -0.019,
    "ruta": "basketball/nba"
   },
   {
@@ -954,9 +876,9 @@
    "inicio": "2026-12-27T23:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.617,
-   "cuota": 1.57,
-   "valor": -0.031,
+   "prob": 0.624,
+   "cuota": 1.56,
+   "valor": -0.029,
    "ruta": "hockey/nhl"
   },
   {
@@ -969,9 +891,9 @@
    "inicio": "2026-12-28T00:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.677,
-   "cuota": 1.44,
-   "valor": -0.025,
+   "prob": 0.628,
+   "cuota": 1.55,
+   "valor": -0.028,
    "ruta": "basketball/nba"
   },
   {
@@ -984,9 +906,9 @@
    "inicio": "2026-12-28T00:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.654,
-   "cuota": 1.49,
-   "valor": -0.027,
+   "prob": 0.646,
+   "cuota": 1.51,
+   "valor": -0.028,
    "ruta": "hockey/nhl"
   },
   {
@@ -1014,9 +936,9 @@
    "inicio": "2026-12-28T01:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.787,
-   "cuota": 1.25,
-   "valor": -0.018,
+   "prob": 0.801,
+   "cuota": 1.23,
+   "valor": -0.017,
    "ruta": "basketball/nba"
   },
   {
@@ -1044,9 +966,9 @@
    "inicio": "2026-12-28T01:20:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.628,
-   "cuota": 1.55,
-   "valor": -0.028,
+   "prob": 0.623,
+   "cuota": 1.56,
+   "valor": -0.029,
    "ruta": "football/nfl"
   },
   {
@@ -1059,10 +981,82 @@
    "inicio": "2026-12-28T02:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.762,
-   "cuota": 1.29,
-   "valor": -0.019,
+   "prob": 0.783,
+   "cuota": 1.25,
+   "valor": -0.018,
    "ruta": "basketball/nba"
+  },
+  {
+   "id": "EC|Carlisle|Hartlepool|2026-12-28",
+   "div": "EC",
+   "liga": "National League",
+   "local": "Carlisle",
+   "visitante": "Hartlepool",
+   "inicio": "2026-12-28T15:00:00.000Z",
+   "tipo": "+2.5",
+   "prob": 0.624,
+   "cuota": 1.57,
+   "valor": -0.021
+  },
+  {
+   "id": "EC|Fylde|Gateshead|2026-12-28",
+   "div": "EC",
+   "liga": "National League",
+   "local": "Fylde",
+   "visitante": "Gateshead",
+   "inicio": "2026-12-28T15:00:00.000Z",
+   "tipo": "1",
+   "prob": 0.724,
+   "cuota": 1.36,
+   "valor": -0.016
+  },
+  {
+   "id": "EC|Halifax|Scunthorpe|2026-12-28",
+   "div": "EC",
+   "liga": "National League",
+   "local": "Halifax",
+   "visitante": "Scunthorpe",
+   "inicio": "2026-12-28T15:00:00.000Z",
+   "tipo": "1",
+   "prob": 0.602,
+   "cuota": 1.62,
+   "valor": -0.025
+  },
+  {
+   "id": "EC|Hornchurch|Boreham Wood|2026-12-28",
+   "div": "EC",
+   "liga": "National League",
+   "local": "Hornchurch",
+   "visitante": "Boreham Wood",
+   "inicio": "2026-12-28T15:00:00.000Z",
+   "tipo": "+2.5",
+   "prob": 0.612,
+   "cuota": 1.57,
+   "valor": -0.039
+  },
+  {
+   "id": "EC|Woking|Yeovil|2026-12-28",
+   "div": "EC",
+   "liga": "National League",
+   "local": "Woking",
+   "visitante": "Yeovil",
+   "inicio": "2026-12-28T15:00:00.000Z",
+   "tipo": "+2.5",
+   "prob": 0.646,
+   "cuota": 1.5,
+   "valor": -0.031
+  },
+  {
+   "id": "EC|Worthing|Aldershot|2026-12-28",
+   "div": "EC",
+   "liga": "National League",
+   "local": "Worthing",
+   "visitante": "Aldershot",
+   "inicio": "2026-12-28T15:00:00.000Z",
+   "tipo": "+2.5",
+   "prob": 0.693,
+   "cuota": 1.4,
+   "valor": -0.029
   },
   {
    "id": "P1|Porto|Nacional|2026-12-28",
@@ -1092,6 +1086,36 @@
    "ruta": "football/college-football"
   },
   {
+   "id": "espn|401893016",
+   "div": "hockey/nhl",
+   "deporte": "Hockey",
+   "liga": "NHL",
+   "local": "Carolina Hurricanes",
+   "visitante": "Tampa Bay Lightning",
+   "inicio": "2026-12-29T00:00:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "1",
+   "prob": 0.63,
+   "cuota": 1.54,
+   "valor": -0.029,
+   "ruta": "hockey/nhl"
+  },
+  {
+   "id": "espn|401893014",
+   "div": "hockey/nhl",
+   "deporte": "Hockey",
+   "liga": "NHL",
+   "local": "Florida Panthers",
+   "visitante": "Nashville Predators",
+   "inicio": "2026-12-29T00:00:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "1",
+   "prob": 0.617,
+   "cuota": 1.57,
+   "valor": -0.031,
+   "ruta": "hockey/nhl"
+  },
+  {
    "id": "espn|401873155",
    "div": "football/nfl",
    "deporte": "Fútbol americano",
@@ -1101,10 +1125,25 @@
    "inicio": "2026-12-29T01:15:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.725,
+   "prob": 0.727,
    "cuota": 1.35,
    "valor": -0.021,
    "ruta": "football/nfl"
+  },
+  {
+   "id": "espn|401893018",
+   "div": "hockey/nhl",
+   "deporte": "Hockey",
+   "liga": "NHL",
+   "local": "Vancouver Canucks",
+   "visitante": "Los Angeles Kings",
+   "inicio": "2026-12-29T02:30:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "2",
+   "prob": 0.68,
+   "cuota": 1.43,
+   "valor": -0.025,
+   "ruta": "hockey/nhl"
   },
   {
    "id": "espn|401879673",
@@ -1119,21 +1158,6 @@
    "prob": 0.708,
    "cuota": 1.38,
    "valor": -0.019,
-   "ruta": "soccer/eng.2"
-  },
-  {
-   "id": "espn|401879668",
-   "div": "E1",
-   "deporte": "Fútbol",
-   "liga": "Championship",
-   "local": "Watford",
-   "visitante": "Wolverhampton Wanderers",
-   "inicio": "2026-12-29T19:45:00.000Z",
-   "casa": "DraftKings",
-   "tipo": "2",
-   "prob": 0.659,
-   "cuota": 1.49,
-   "valor": -0.02,
    "ruta": "soccer/eng.2"
   },
   {
@@ -1164,6 +1188,21 @@
    "prob": 0.647,
    "cuota": 1.51,
    "valor": -0.021,
+   "ruta": "soccer/eng.2"
+  },
+  {
+   "id": "espn|401879668",
+   "div": "E1",
+   "deporte": "Fútbol",
+   "liga": "Championship",
+   "local": "Watford",
+   "visitante": "Wolverhampton Wanderers",
+   "inicio": "2026-12-29T19:45:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "2",
+   "prob": 0.65,
+   "cuota": 1.5,
+   "valor": -0.026,
    "ruta": "soccer/eng.2"
   },
   {
@@ -1236,9 +1275,9 @@
    "inicio": "2026-12-30T19:30:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.604,
+   "prob": 0.605,
    "cuota": 1.61,
-   "valor": -0.031,
+   "valor": -0.028,
    "ruta": "soccer/eng.1"
   },
   {
@@ -1287,6 +1326,21 @@
    "ruta": "soccer/sco.1"
   },
   {
+   "id": "espn|401878291",
+   "div": "SC0",
+   "deporte": "Fútbol",
+   "liga": "Premiership (Escocia)",
+   "local": "St Johnstone",
+   "visitante": "Heart of Midlothian",
+   "inicio": "2026-12-30T19:45:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "2",
+   "prob": 0.611,
+   "cuota": 1.57,
+   "valor": -0.04,
+   "ruta": "soccer/sco.1"
+  },
+  {
    "id": "espn|401879189",
    "div": "E0",
    "deporte": "Fútbol",
@@ -1295,10 +1349,10 @@
    "visitante": "Chelsea",
    "inicio": "2026-12-30T20:15:00.000Z",
    "casa": "DraftKings",
-   "tipo": "+2.5",
-   "prob": 0.612,
-   "cuota": 1.56,
-   "valor": -0.047,
+   "tipo": "2",
+   "prob": 0.618,
+   "cuota": 1.57,
+   "valor": -0.029,
    "ruta": "soccer/eng.1"
   }
  ]
