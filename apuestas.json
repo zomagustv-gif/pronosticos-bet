@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T19:28:59.682Z",
+ "actualizado": "2026-12-27T00:56:20.465Z",
  "reglas": {
   "probMin": 0.7,
   "cuotaMin": 1.2,
@@ -47,11 +47,11 @@
   "rentabilidad": -1
  },
  "historialEspn": {
-  "n": 11,
-  "aciertos": 6,
-  "acierto": 0.545,
-  "esperado": 0.768,
-  "rentabilidad": -0.315
+  "n": 15,
+  "aciertos": 9,
+  "acierto": 0.6,
+  "esperado": 0.757,
+  "rentabilidad": -0.232
  },
  "pronosticos": [
   {
@@ -393,8 +393,9 @@
    "cuota": 1.29,
    "valor": -0.031,
    "ruta": "soccer/sco.1",
-   "estado": "pendiente",
-   "publicado": "2026-12-23T12:41:11.938Z"
+   "estado": "ganada",
+   "publicado": "2026-12-23T12:41:11.938Z",
+   "marcador": "1-4"
   },
   {
    "id": "espn|401874418",
@@ -410,8 +411,9 @@
    "cuota": 1.38,
    "valor": -0.024,
    "ruta": "football/college-football",
-   "estado": "pendiente",
-   "publicado": "2026-12-26T06:13:49.102Z"
+   "estado": "ganada",
+   "publicado": "2026-12-26T06:13:49.102Z",
+   "marcador": "17-31"
   },
   {
    "id": "espn|401874419",
@@ -427,8 +429,9 @@
    "cuota": 1.39,
    "valor": -0.024,
    "ruta": "football/college-football",
-   "estado": "pendiente",
-   "publicado": "2026-12-24T23:04:59.141Z"
+   "estado": "perdida",
+   "publicado": "2026-12-24T23:04:59.141Z",
+   "marcador": "14-35"
   },
   {
    "id": "espn|401873145",
@@ -444,8 +447,9 @@
    "cuota": 1.31,
    "valor": -0.02,
    "ruta": "football/nfl",
-   "estado": "pendiente",
-   "publicado": "2026-12-23T12:41:11.938Z"
+   "estado": "ganada",
+   "publicado": "2026-12-23T12:41:11.938Z",
+   "marcador": "23-41"
   },
   {
    "id": "espn|401892999",
@@ -550,6 +554,23 @@
    "publicado": "2026-12-26T13:26:55.501Z"
   },
   {
+   "id": "espn|401910196",
+   "div": "basketball/nba",
+   "deporte": "Baloncesto",
+   "liga": "NBA",
+   "local": "Cleveland Cavaliers",
+   "visitante": "Washington Wizards",
+   "inicio": "2026-12-27T23:00:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "1",
+   "prob": 0.823,
+   "cuota": 1.2,
+   "valor": -0.016,
+   "ruta": "basketball/nba",
+   "estado": "pendiente",
+   "publicado": "2026-12-27T00:56:20.465Z"
+  },
+  {
    "id": "P1|Porto|Nacional|2026-12-28",
    "div": "P1",
    "liga": "Liga Portugal",
@@ -634,135 +655,6 @@
  ],
  "candidatas": [
   {
-   "id": "B1|Standard|St. Gilloise|2026-12-26",
-   "div": "B1",
-   "liga": "Pro League (Bélgica)",
-   "local": "Standard",
-   "visitante": "St. Gilloise",
-   "inicio": "2026-12-26T19:45:00.000Z",
-   "tipo": "2",
-   "prob": 0.646,
-   "cuota": 1.5,
-   "valor": -0.031
-  },
-  {
-   "id": "E0|Newcastle|Man City|2026-12-26",
-   "div": "E0",
-   "liga": "Premier League",
-   "local": "Newcastle",
-   "visitante": "Man City",
-   "inicio": "2026-12-26T20:00:00.000Z",
-   "tipo": "+2.5",
-   "prob": 0.634,
-   "cuota": 1.53,
-   "valor": -0.03
-  },
-  {
-   "id": "espn|401874419",
-   "div": "football/college-football",
-   "deporte": "Fútbol americano",
-   "liga": "NCAA",
-   "local": "North Carolina Tar Heels",
-   "visitante": "Illinois Fighting Illini",
-   "inicio": "2026-12-26T20:30:00.000Z",
-   "casa": "DraftKings",
-   "tipo": "1",
-   "prob": 0.749,
-   "cuota": 1.31,
-   "valor": -0.021,
-   "ruta": "football/college-football"
-  },
-  {
-   "id": "espn|401910188",
-   "div": "basketball/nba",
-   "deporte": "Baloncesto",
-   "liga": "NBA",
-   "local": "Atlanta Hawks",
-   "visitante": "Charlotte Hornets",
-   "inicio": "2026-12-26T20:30:00.000Z",
-   "casa": "DraftKings",
-   "tipo": "1",
-   "prob": 0.666,
-   "cuota": 1.46,
-   "valor": -0.025,
-   "ruta": "basketball/nba"
-  },
-  {
-   "id": "espn|401873145",
-   "div": "football/nfl",
-   "deporte": "Fútbol americano",
-   "liga": "NFL",
-   "local": "Indianapolis Colts",
-   "visitante": "Cincinnati Bengals",
-   "inicio": "2026-12-26T21:30:00.000Z",
-   "casa": "DraftKings",
-   "tipo": "2",
-   "prob": 0.812,
-   "cuota": 1.21,
-   "valor": -0.016,
-   "ruta": "football/nfl"
-  },
-  {
-   "id": "espn|401874420",
-   "div": "football/college-football",
-   "deporte": "Fútbol americano",
-   "liga": "NCAA",
-   "local": "Central Michigan Chippewas",
-   "visitante": "Marshall Thundering Herd",
-   "inicio": "2026-12-26T22:30:00.000Z",
-   "casa": "DraftKings",
-   "tipo": "2",
-   "prob": 0.687,
-   "cuota": 1.42,
-   "valor": -0.025,
-   "ruta": "football/college-football"
-  },
-  {
-   "id": "espn|401892999",
-   "div": "hockey/nhl",
-   "deporte": "Hockey",
-   "liga": "NHL",
-   "local": "Carolina Hurricanes",
-   "visitante": "Pittsburgh Penguins",
-   "inicio": "2026-12-27T00:00:00.000Z",
-   "casa": "DraftKings",
-   "tipo": "1",
-   "prob": 0.767,
-   "cuota": 1.28,
-   "valor": -0.02,
-   "ruta": "hockey/nhl"
-  },
-  {
-   "id": "espn|401893001",
-   "div": "hockey/nhl",
-   "deporte": "Hockey",
-   "liga": "NHL",
-   "local": "Minnesota Wild",
-   "visitante": "Winnipeg Jets",
-   "inicio": "2026-12-27T00:00:00.000Z",
-   "casa": "DraftKings",
-   "tipo": "1",
-   "prob": 0.668,
-   "cuota": 1.46,
-   "valor": -0.026,
-   "ruta": "hockey/nhl"
-  },
-  {
-   "id": "espn|401874422",
-   "div": "football/college-football",
-   "deporte": "Fútbol americano",
-   "liga": "NCAA",
-   "local": "UCF Knights",
-   "visitante": "Minnesota Golden Gophers",
-   "inicio": "2026-12-27T00:30:00.000Z",
-   "casa": "DraftKings",
-   "tipo": "1",
-   "prob": 0.63,
-   "cuota": 1.54,
-   "valor": -0.029,
-   "ruta": "football/college-football"
-  },
-  {
    "id": "espn|401873147",
    "div": "football/nfl",
    "deporte": "Fútbol americano",
@@ -772,8 +664,8 @@
    "inicio": "2026-12-27T01:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.753,
-   "cuota": 1.3,
+   "prob": 0.764,
+   "cuota": 1.28,
    "valor": -0.019,
    "ruta": "football/nfl"
   },
@@ -787,9 +679,9 @@
    "inicio": "2026-12-27T01:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.631,
+   "prob": 0.632,
    "cuota": 1.54,
-   "valor": -0.028,
+   "valor": -0.029,
    "ruta": "basketball/nba"
   },
   {
@@ -802,9 +694,9 @@
    "inicio": "2026-12-27T01:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.639,
-   "cuota": 1.52,
-   "valor": -0.028,
+   "prob": 0.63,
+   "cuota": 1.54,
+   "valor": -0.029,
    "ruta": "hockey/nhl"
   },
   {
@@ -847,9 +739,9 @@
    "inicio": "2026-12-27T03:30:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.773,
-   "cuota": 1.27,
-   "valor": -0.019,
+   "prob": 0.783,
+   "cuota": 1.25,
+   "valor": -0.018,
    "ruta": "basketball/nba"
   },
   {
@@ -901,6 +793,21 @@
    "valor": -0.011
   },
   {
+   "id": "espn|401879195",
+   "div": "E0",
+   "deporte": "Fútbol",
+   "liga": "Premier League",
+   "local": "Manchester United",
+   "visitante": "Nottingham Forest",
+   "inicio": "2026-12-27T16:30:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "+2.5",
+   "prob": 0.605,
+   "cuota": 1.59,
+   "valor": -0.039,
+   "ruta": "soccer/eng.1"
+  },
+  {
    "id": "espn|401873148",
    "div": "football/nfl",
    "deporte": "Fútbol americano",
@@ -910,8 +817,8 @@
    "inicio": "2026-12-27T18:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.716,
-   "cuota": 1.36,
+   "prob": 0.715,
+   "cuota": 1.37,
    "valor": -0.022,
    "ruta": "football/nfl"
   },
@@ -925,7 +832,7 @@
    "inicio": "2026-12-27T18:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.658,
+   "prob": 0.659,
    "cuota": 1.48,
    "valor": -0.025,
    "ruta": "football/nfl"
@@ -940,9 +847,9 @@
    "inicio": "2026-12-27T18:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.614,
+   "prob": 0.613,
    "cuota": 1.58,
-   "valor": -0.03,
+   "valor": -0.029,
    "ruta": "football/nfl"
   },
   {
@@ -956,6 +863,21 @@
    "prob": 0.689,
    "cuota": 1.44,
    "valor": -0.008
+  },
+  {
+   "id": "espn|401910196",
+   "div": "basketball/nba",
+   "deporte": "Baloncesto",
+   "liga": "NBA",
+   "local": "Cleveland Cavaliers",
+   "visitante": "Washington Wizards",
+   "inicio": "2026-12-27T23:00:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "1",
+   "prob": 0.823,
+   "cuota": 1.2,
+   "valor": -0.016,
+   "ruta": "basketball/nba"
   },
   {
    "id": "espn|401893009",
@@ -1012,9 +934,9 @@
    "inicio": "2026-12-28T01:20:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.661,
-   "cuota": 1.47,
-   "valor": -0.025,
+   "prob": 0.652,
+   "cuota": 1.5,
+   "valor": -0.026,
    "ruta": "football/nfl"
   },
   {
@@ -1054,40 +976,10 @@
    "inicio": "2026-12-29T01:15:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.715,
+   "prob": 0.716,
    "cuota": 1.37,
    "valor": -0.022,
    "ruta": "football/nfl"
-  },
-  {
-   "id": "espn|401874424",
-   "div": "football/college-football",
-   "deporte": "Fútbol americano",
-   "liga": "NCAA",
-   "local": "South Carolina Gamecocks",
-   "visitante": "East Carolina Pirates",
-   "inicio": "2026-12-29T19:00:00.000Z",
-   "casa": "DraftKings",
-   "tipo": "1",
-   "prob": 0.854,
-   "cuota": 1.15,
-   "valor": -0.015,
-   "ruta": "football/college-football"
-  },
-  {
-   "id": "espn|401879667",
-   "div": "E1",
-   "deporte": "Fútbol",
-   "liga": "Championship",
-   "local": "West Bromwich Albion",
-   "visitante": "Preston North End",
-   "inicio": "2026-12-29T19:45:00.000Z",
-   "casa": "DraftKings",
-   "tipo": "1",
-   "prob": 0.712,
-   "cuota": 1.37,
-   "valor": -0.024,
-   "ruta": "soccer/eng.2"
   },
   {
    "id": "espn|401879673",
@@ -1101,22 +993,7 @@
    "tipo": "1",
    "prob": 0.708,
    "cuota": 1.38,
-   "valor": -0.025,
-   "ruta": "soccer/eng.2"
-  },
-  {
-   "id": "espn|401879671",
-   "div": "E1",
-   "deporte": "Fútbol",
-   "liga": "Championship",
-   "local": "Norwich City",
-   "visitante": "Charlton Athletic",
-   "inicio": "2026-12-29T19:45:00.000Z",
-   "casa": "DraftKings",
-   "tipo": "1",
-   "prob": 0.642,
-   "cuota": 1.51,
-   "valor": -0.029,
+   "valor": -0.019,
    "ruta": "soccer/eng.2"
   },
   {
@@ -1129,25 +1006,40 @@
    "inicio": "2026-12-29T19:45:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.657,
-   "cuota": 1.48,
-   "valor": -0.03,
+   "prob": 0.659,
+   "cuota": 1.49,
+   "valor": -0.02,
    "ruta": "soccer/eng.2"
   },
   {
-   "id": "espn|401879192",
-   "div": "E0",
+   "id": "espn|401879667",
+   "div": "E1",
    "deporte": "Fútbol",
-   "liga": "Premier League",
-   "local": "Everton",
-   "visitante": "Manchester City",
-   "inicio": "2026-12-29T20:15:00.000Z",
+   "liga": "Championship",
+   "local": "West Bromwich Albion",
+   "visitante": "Preston North End",
+   "inicio": "2026-12-29T19:45:00.000Z",
    "casa": "DraftKings",
-   "tipo": "+2.5",
-   "prob": 0.601,
-   "cuota": 1.59,
-   "valor": -0.046,
-   "ruta": "soccer/eng.1"
+   "tipo": "1",
+   "prob": 0.718,
+   "cuota": 1.36,
+   "valor": -0.02,
+   "ruta": "soccer/eng.2"
+  },
+  {
+   "id": "espn|401879671",
+   "div": "E1",
+   "deporte": "Fútbol",
+   "liga": "Championship",
+   "local": "Norwich City",
+   "visitante": "Charlton Athletic",
+   "inicio": "2026-12-29T19:45:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "1",
+   "prob": 0.641,
+   "cuota": 1.53,
+   "valor": -0.021,
+   "ruta": "soccer/eng.2"
   },
   {
    "id": "espn|401879670",
@@ -1159,9 +1051,9 @@
    "inicio": "2026-12-29T20:15:00.000Z",
    "casa": "DraftKings",
    "tipo": "-3.5",
-   "prob": 0.612,
-   "cuota": 1.56,
-   "valor": -0.047,
+   "prob": 0.605,
+   "cuota": 1.59,
+   "valor": -0.039,
    "ruta": "soccer/eng.2"
   },
   {
