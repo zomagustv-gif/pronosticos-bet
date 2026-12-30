@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T20:25:23.688Z",
+ "actualizado": "2026-12-30T23:46:29.651Z",
  "reglas": {
   "probMin": 0.7,
   "cuotaMin": 1.2,
@@ -47,11 +47,11 @@
   "rentabilidad": 0.074
  },
  "historialEspn": {
-  "n": 39,
-  "aciertos": 28,
-  "acierto": 0.718,
-  "esperado": 0.759,
-  "rentabilidad": -0.08
+  "n": 40,
+  "aciertos": 29,
+  "acierto": 0.725,
+  "esperado": 0.761,
+  "rentabilidad": -0.075
  },
  "pronosticos": [
   {
@@ -949,8 +949,9 @@
    "cuota": 1.15,
    "valor": -0.022,
    "ruta": "soccer/sco.1",
-   "estado": "pendiente",
-   "publicado": "2026-12-27T10:30:52.635Z"
+   "estado": "ganada",
+   "publicado": "2026-12-27T10:30:52.635Z",
+   "marcador": "3-0"
   },
   {
    "id": "SC0|Dundee United|Celtic|2026-12-30",
@@ -1284,8 +1285,8 @@
    "inicio": "2026-12-31T00:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.784,
-   "cuota": 1.25,
+   "prob": 0.795,
+   "cuota": 1.24,
    "valor": -0.018,
    "ruta": "basketball/nba"
   },
@@ -1299,9 +1300,9 @@
    "inicio": "2026-12-31T00:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.63,
-   "cuota": 1.54,
-   "valor": -0.029,
+   "prob": 0.646,
+   "cuota": 1.51,
+   "valor": -0.028,
    "ruta": "hockey/nhl"
   },
   {
@@ -1314,9 +1315,9 @@
    "inicio": "2026-12-31T00:30:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.741,
-   "cuota": 1.32,
-   "valor": -0.02,
+   "prob": 0.728,
+   "cuota": 1.34,
+   "valor": -0.021,
    "ruta": "basketball/nba"
   },
   {
@@ -1344,9 +1345,9 @@
    "inicio": "2026-12-31T02:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.652,
-   "cuota": 1.49,
-   "valor": -0.027,
+   "prob": 0.663,
+   "cuota": 1.47,
+   "valor": -0.026,
    "ruta": "basketball/nba"
   },
   {
@@ -1374,9 +1375,9 @@
    "inicio": "2026-12-31T03:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.739,
-   "cuota": 1.32,
-   "valor": -0.02,
+   "prob": 0.617,
+   "cuota": 1.57,
+   "valor": -0.029,
    "ruta": "basketball/nba"
   },
   {
@@ -1464,9 +1465,9 @@
    "inicio": "2027-01-01T01:15:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.827,
-   "cuota": 1.19,
-   "valor": -0.016,
+   "prob": 0.839,
+   "cuota": 1.17,
+   "valor": -0.015,
    "ruta": "football/nfl"
   },
   {
@@ -1599,9 +1600,9 @@
    "inicio": "2027-01-02T15:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.778,
+   "prob": 0.782,
    "cuota": 1.26,
-   "valor": -0.018,
+   "valor": -0.017,
    "ruta": "soccer/eng.1"
   },
   {
@@ -1613,7 +1614,7 @@
    "visitante": "Crystal Palace",
    "inicio": "2027-01-02T15:00:00.000Z",
    "casa": "DraftKings",
-   "tipo": "+2.5",
+   "tipo": "-3.5",
    "prob": 0.613,
    "cuota": 1.57,
    "valor": -0.037,
@@ -1689,9 +1690,9 @@
    "inicio": "2027-01-02T20:30:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.783,
-   "cuota": 1.25,
-   "valor": -0.019,
+   "prob": 0.789,
+   "cuota": 1.24,
+   "valor": -0.018,
    "ruta": "football/college-football"
   },
   {
@@ -1704,9 +1705,9 @@
    "inicio": "2027-01-02T20:30:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.718,
-   "cuota": 1.35,
-   "valor": -0.03,
+   "prob": 0.717,
+   "cuota": 1.36,
+   "valor": -0.028,
    "ruta": "soccer/por.1"
   },
   {
@@ -1734,8 +1735,8 @@
    "inicio": "2027-01-02T21:30:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.737,
-   "cuota": 1.33,
+   "prob": 0.741,
+   "cuota": 1.32,
    "valor": -0.02,
    "ruta": "football/nfl"
   },
@@ -1764,7 +1765,7 @@
    "inicio": "2027-01-03T01:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.787,
+   "prob": 0.788,
    "cuota": 1.25,
    "valor": -0.018,
    "ruta": "football/nfl"
