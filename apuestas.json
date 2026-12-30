@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T06:49:52.023Z",
+ "actualizado": "2026-12-30T20:25:23.688Z",
  "reglas": {
   "probMin": 0.7,
   "cuotaMin": 1.2,
@@ -47,11 +47,11 @@
   "rentabilidad": 0.074
  },
  "historialEspn": {
-  "n": 38,
-  "aciertos": 27,
-  "acierto": 0.711,
-  "esperado": 0.76,
-  "rentabilidad": -0.091
+  "n": 39,
+  "aciertos": 28,
+  "acierto": 0.718,
+  "esperado": 0.759,
+  "rentabilidad": -0.08
  },
  "pronosticos": [
   {
@@ -931,8 +931,9 @@
    "cuota": 1.34,
    "valor": -0.022,
    "ruta": "football/college-football",
-   "estado": "pendiente",
-   "publicado": "2026-12-27T10:30:52.635Z"
+   "estado": "ganada",
+   "publicado": "2026-12-27T10:30:52.635Z",
+   "marcador": "61-17"
   },
   {
    "id": "espn|401878292",
@@ -1049,6 +1050,23 @@
    "ruta": "football/college-football",
    "estado": "pendiente",
    "publicado": "2026-12-28T20:10:22.692Z"
+  },
+  {
+   "id": "espn|401893036",
+   "div": "hockey/nhl",
+   "deporte": "Hockey",
+   "liga": "NHL",
+   "local": "Detroit Red Wings",
+   "visitante": "Carolina Hurricanes",
+   "inicio": "2026-12-31T19:00:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "2",
+   "prob": 0.719,
+   "cuota": 1.36,
+   "valor": -0.023,
+   "ruta": "hockey/nhl",
+   "estado": "pendiente",
+   "publicado": "2026-12-30T20:25:23.688Z"
   },
   {
    "id": "espn|401873156",
@@ -1170,6 +1188,23 @@
    "publicado": "2026-12-30T06:49:52.023Z"
   },
   {
+   "id": "espn|401885340",
+   "div": "P1",
+   "deporte": "Fútbol",
+   "liga": "Liga Portugal",
+   "local": "Sporting CP",
+   "visitante": "Santa Clara",
+   "inicio": "2027-01-02T20:30:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "1",
+   "prob": 0.718,
+   "cuota": 1.35,
+   "valor": -0.03,
+   "ruta": "soccer/por.1",
+   "estado": "pendiente",
+   "publicado": "2026-12-30T20:25:23.688Z"
+  },
+  {
    "id": "espn|401873160",
    "div": "football/nfl",
    "deporte": "Fútbol americano",
@@ -1240,117 +1275,6 @@
  ],
  "candidatas": [
   {
-   "id": "espn|401874427",
-   "div": "football/college-football",
-   "deporte": "Fútbol americano",
-   "liga": "NCAA",
-   "local": "Auburn Tigers",
-   "visitante": "Louisville Cardinals",
-   "inicio": "2026-12-30T16:30:00.000Z",
-   "casa": "DraftKings",
-   "tipo": "1",
-   "prob": 0.815,
-   "cuota": 1.21,
-   "valor": -0.017,
-   "ruta": "football/college-football"
-  },
-  {
-   "id": "E0|Coventry|Brentford|2026-12-30",
-   "div": "E0",
-   "liga": "Premier League",
-   "local": "Coventry",
-   "visitante": "Brentford",
-   "inicio": "2026-12-30T19:30:00.000Z",
-   "tipo": "+2.5",
-   "prob": 0.605,
-   "cuota": 1.62,
-   "valor": -0.02
-  },
-  {
-   "id": "E0|Fulham|Arsenal|2026-12-30",
-   "div": "E0",
-   "liga": "Premier League",
-   "local": "Fulham",
-   "visitante": "Arsenal",
-   "inicio": "2026-12-30T19:30:00.000Z",
-   "tipo": "2",
-   "prob": 0.66,
-   "cuota": 1.5,
-   "valor": -0.011
-  },
-  {
-   "id": "E0|Man United|Sunderland|2026-12-30",
-   "div": "E0",
-   "liga": "Premier League",
-   "local": "Man United",
-   "visitante": "Sunderland",
-   "inicio": "2026-12-30T19:30:00.000Z",
-   "tipo": "1",
-   "prob": 0.625,
-   "cuota": 1.57,
-   "valor": -0.019
-  },
-  {
-   "id": "SC0|Dundee United|Celtic|2026-12-30",
-   "div": "SC0",
-   "liga": "Premiership (Escocia)",
-   "local": "Dundee United",
-   "visitante": "Celtic",
-   "inicio": "2026-12-30T19:45:00.000Z",
-   "tipo": "+2.5",
-   "prob": 0.719,
-   "cuota": 1.36,
-   "valor": -0.022
-  },
-  {
-   "id": "SC0|Rangers|Dundee|2026-12-30",
-   "div": "SC0",
-   "liga": "Premiership (Escocia)",
-   "local": "Rangers",
-   "visitante": "Dundee",
-   "inicio": "2026-12-30T19:45:00.000Z",
-   "tipo": "+2.5",
-   "prob": 0.743,
-   "cuota": 1.33,
-   "valor": -0.012
-  },
-  {
-   "id": "SC0|St Johnstone|Hearts|2026-12-30",
-   "div": "SC0",
-   "liga": "Premiership (Escocia)",
-   "local": "St Johnstone",
-   "visitante": "Hearts",
-   "inicio": "2026-12-30T19:45:00.000Z",
-   "tipo": "2",
-   "prob": 0.614,
-   "cuota": 1.57,
-   "valor": -0.036
-  },
-  {
-   "id": "E0|Aston Villa|Liverpool|2026-12-30",
-   "div": "E0",
-   "liga": "Premier League",
-   "local": "Aston Villa",
-   "visitante": "Liverpool",
-   "inicio": "2026-12-30T20:15:00.000Z",
-   "tipo": "+2.5",
-   "prob": 0.675,
-   "cuota": 1.44,
-   "valor": -0.028
-  },
-  {
-   "id": "E0|Ipswich|Chelsea|2026-12-30",
-   "div": "E0",
-   "liga": "Premier League",
-   "local": "Ipswich",
-   "visitante": "Chelsea",
-   "inicio": "2026-12-30T20:15:00.000Z",
-   "tipo": "2",
-   "prob": 0.602,
-   "cuota": 1.6,
-   "valor": -0.037
-  },
-  {
    "id": "espn|401910220",
    "div": "basketball/nba",
    "deporte": "Baloncesto",
@@ -1360,9 +1284,9 @@
    "inicio": "2026-12-31T00:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.773,
-   "cuota": 1.27,
-   "valor": -0.019,
+   "prob": 0.784,
+   "cuota": 1.25,
+   "valor": -0.018,
    "ruta": "basketball/nba"
   },
   {
@@ -1375,9 +1299,9 @@
    "inicio": "2026-12-31T00:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.61,
-   "cuota": 1.59,
-   "valor": -0.03,
+   "prob": 0.63,
+   "cuota": 1.54,
+   "valor": -0.029,
    "ruta": "hockey/nhl"
   },
   {
@@ -1390,9 +1314,9 @@
    "inicio": "2026-12-31T00:30:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.73,
-   "cuota": 1.34,
-   "valor": -0.021,
+   "prob": 0.741,
+   "cuota": 1.32,
+   "valor": -0.02,
    "ruta": "basketball/nba"
   },
   {
@@ -1405,7 +1329,7 @@
    "inicio": "2026-12-31T01:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.84,
+   "prob": 0.844,
    "cuota": 1.17,
    "valor": -0.015,
    "ruta": "basketball/nba"
@@ -1420,9 +1344,9 @@
    "inicio": "2026-12-31T02:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.668,
-   "cuota": 1.46,
-   "valor": -0.025,
+   "prob": 0.652,
+   "cuota": 1.49,
+   "valor": -0.027,
    "ruta": "basketball/nba"
   },
   {
@@ -1435,8 +1359,8 @@
    "inicio": "2026-12-31T02:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.607,
-   "cuota": 1.6,
+   "prob": 0.614,
+   "cuota": 1.58,
    "valor": -0.029,
    "ruta": "basketball/nba"
   },
@@ -1450,25 +1374,10 @@
    "inicio": "2026-12-31T03:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.726,
-   "cuota": 1.35,
-   "valor": -0.022,
+   "prob": 0.739,
+   "cuota": 1.32,
+   "valor": -0.02,
    "ruta": "basketball/nba"
-  },
-  {
-   "id": "espn|401893034",
-   "div": "hockey/nhl",
-   "deporte": "Hockey",
-   "liga": "NHL",
-   "local": "Los Angeles Kings",
-   "visitante": "Toronto Maple Leafs",
-   "inicio": "2026-12-31T03:00:00.000Z",
-   "casa": "DraftKings",
-   "tipo": "1",
-   "prob": 0.617,
-   "cuota": 1.57,
-   "valor": -0.031,
-   "ruta": "hockey/nhl"
   },
   {
    "id": "espn|401874396",
@@ -1484,6 +1393,51 @@
    "cuota": 1.34,
    "valor": -0.022,
    "ruta": "football/college-football"
+  },
+  {
+   "id": "espn|401893036",
+   "div": "hockey/nhl",
+   "deporte": "Hockey",
+   "liga": "NHL",
+   "local": "Detroit Red Wings",
+   "visitante": "Carolina Hurricanes",
+   "inicio": "2026-12-31T19:00:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "2",
+   "prob": 0.719,
+   "cuota": 1.36,
+   "valor": -0.023,
+   "ruta": "hockey/nhl"
+  },
+  {
+   "id": "espn|401893035",
+   "div": "hockey/nhl",
+   "deporte": "Hockey",
+   "liga": "NHL",
+   "local": "Ottawa Senators",
+   "visitante": "Pittsburgh Penguins",
+   "inicio": "2026-12-31T19:00:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "1",
+   "prob": 0.654,
+   "cuota": 1.49,
+   "valor": -0.027,
+   "ruta": "hockey/nhl"
+  },
+  {
+   "id": "espn|401893039",
+   "div": "hockey/nhl",
+   "deporte": "Hockey",
+   "liga": "NHL",
+   "local": "Vegas Golden Knights",
+   "visitante": "St. Louis Blues",
+   "inicio": "2026-12-31T20:00:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "1",
+   "prob": 0.606,
+   "cuota": 1.6,
+   "valor": -0.029,
+   "ruta": "hockey/nhl"
   },
   {
    "id": "espn|401874430",
@@ -1510,7 +1464,7 @@
    "inicio": "2027-01-01T01:15:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.824,
+   "prob": 0.827,
    "cuota": 1.19,
    "valor": -0.016,
    "ruta": "football/nfl"
@@ -1528,6 +1482,21 @@
    "prob": 0.762,
    "cuota": 1.29,
    "valor": -0.02,
+   "ruta": "soccer/eng.2"
+  },
+  {
+   "id": "espn|401879664",
+   "div": "E1",
+   "deporte": "Fútbol",
+   "liga": "Championship",
+   "local": "Bristol City",
+   "visitante": "West Ham United",
+   "inicio": "2027-01-01T15:00:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "2",
+   "prob": 0.601,
+   "cuota": 1.63,
+   "valor": -0.023,
    "ruta": "soccer/eng.2"
   },
   {
@@ -1585,9 +1554,9 @@
    "inicio": "2027-01-02T11:30:00.000Z",
    "casa": "DraftKings",
    "tipo": "-2.5",
-   "prob": 0.631,
-   "cuota": 1.51,
-   "valor": -0.045,
+   "prob": 0.624,
+   "cuota": 1.54,
+   "valor": -0.039,
    "ruta": "soccer/ita.1"
   },
   {
@@ -1600,9 +1569,9 @@
    "inicio": "2027-01-02T14:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "+2.5",
-   "prob": 0.604,
-   "cuota": 1.57,
-   "valor": -0.05,
+   "prob": 0.605,
+   "cuota": 1.59,
+   "valor": -0.039,
    "ruta": "soccer/ita.1"
   },
   {
@@ -1615,9 +1584,9 @@
    "inicio": "2027-01-02T15:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.823,
-   "cuota": 1.19,
-   "valor": -0.02,
+   "prob": 0.822,
+   "cuota": 1.2,
+   "valor": -0.014,
    "ruta": "soccer/eng.1"
   },
   {
@@ -1630,9 +1599,9 @@
    "inicio": "2027-01-02T15:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.784,
-   "cuota": 1.25,
-   "valor": -0.02,
+   "prob": 0.778,
+   "cuota": 1.26,
+   "valor": -0.018,
    "ruta": "soccer/eng.1"
   },
   {
@@ -1644,10 +1613,10 @@
    "visitante": "Crystal Palace",
    "inicio": "2027-01-02T15:00:00.000Z",
    "casa": "DraftKings",
-   "tipo": "-3.5",
-   "prob": 0.609,
+   "tipo": "+2.5",
+   "prob": 0.613,
    "cuota": 1.57,
-   "valor": -0.043,
+   "valor": -0.037,
    "ruta": "soccer/eng.1"
   },
   {
@@ -1662,23 +1631,8 @@
    "tipo": "1",
    "prob": 0.674,
    "cuota": 1.43,
-   "valor": -0.039,
+   "valor": -0.033,
    "ruta": "soccer/ita.1"
-  },
-  {
-   "id": "espn|401878729",
-   "div": "E0",
-   "deporte": "Fútbol",
-   "liga": "Premier League",
-   "local": "AFC Bournemouth",
-   "visitante": "Aston Villa",
-   "inicio": "2027-01-02T17:30:00.000Z",
-   "casa": "DraftKings",
-   "tipo": "+2.5",
-   "prob": 0.601,
-   "cuota": 1.59,
-   "valor": -0.046,
-   "ruta": "soccer/eng.1"
   },
   {
    "id": "espn|401882754",
@@ -1706,8 +1660,8 @@
    "casa": "DraftKings",
    "tipo": "1",
    "prob": 0.647,
-   "cuota": 1.5,
-   "valor": -0.029,
+   "cuota": 1.51,
+   "valor": -0.021,
    "ruta": "soccer/fra.1"
   },
   {
@@ -1720,9 +1674,9 @@
    "inicio": "2027-01-02T20:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "+2.5",
-   "prob": 0.604,
-   "cuota": 1.57,
-   "valor": -0.05,
+   "prob": 0.605,
+   "cuota": 1.59,
+   "valor": -0.039,
    "ruta": "soccer/fra.1"
   },
   {
@@ -1739,6 +1693,21 @@
    "cuota": 1.25,
    "valor": -0.019,
    "ruta": "football/college-football"
+  },
+  {
+   "id": "espn|401885340",
+   "div": "P1",
+   "deporte": "Fútbol",
+   "liga": "Liga Portugal",
+   "local": "Sporting CP",
+   "visitante": "Santa Clara",
+   "inicio": "2027-01-02T20:30:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "1",
+   "prob": 0.718,
+   "cuota": 1.35,
+   "valor": -0.03,
+   "ruta": "soccer/por.1"
   },
   {
    "id": "espn|401923399",
@@ -1765,9 +1734,9 @@
    "inicio": "2027-01-02T21:30:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.729,
-   "cuota": 1.34,
-   "valor": -0.021,
+   "prob": 0.737,
+   "cuota": 1.33,
+   "valor": -0.02,
    "ruta": "football/nfl"
   },
   {
@@ -1795,8 +1764,8 @@
    "inicio": "2027-01-03T01:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.782,
-   "cuota": 1.26,
+   "prob": 0.787,
+   "cuota": 1.25,
    "valor": -0.018,
    "ruta": "football/nfl"
   }
