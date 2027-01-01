@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T23:43:51.758Z",
+ "actualizado": "2027-01-01T07:15:23.896Z",
  "reglas": {
   "probMin": 0.7,
   "cuotaMin": 1.2,
@@ -47,11 +47,11 @@
   "rentabilidad": 0.118
  },
  "historialEspn": {
-  "n": 48,
-  "aciertos": 36,
-  "acierto": 0.75,
-  "esperado": 0.762,
-  "rentabilidad": -0.042
+  "n": 50,
+  "aciertos": 38,
+  "acierto": 0.76,
+  "esperado": 0.764,
+  "rentabilidad": -0.033
  },
  "pronosticos": [
   {
@@ -1127,8 +1127,9 @@
    "cuota": 1.15,
    "valor": -0.014,
    "ruta": "basketball/nba",
-   "estado": "pendiente",
-   "publicado": "2026-12-31T06:50:37.606Z"
+   "estado": "ganada",
+   "publicado": "2026-12-31T06:50:37.606Z",
+   "marcador": "111-116"
   },
   {
    "id": "espn|401873156",
@@ -1144,8 +1145,9 @@
    "cuota": 1.24,
    "valor": -0.018,
    "ruta": "football/nfl",
-   "estado": "pendiente",
-   "publicado": "2026-12-28T06:57:28.349Z"
+   "estado": "ganada",
+   "publicado": "2026-12-28T06:57:28.349Z",
+   "marcador": "37-30"
   },
   {
    "id": "E1|Southampton|Cardiff|2027-01-01",
@@ -1194,6 +1196,57 @@
    "ruta": "football/college-football",
    "estado": "pendiente",
    "publicado": "2026-12-29T15:13:48.054Z"
+  },
+  {
+   "id": "espn|401910237",
+   "div": "basketball/nba",
+   "deporte": "Baloncesto",
+   "liga": "NBA",
+   "local": "Toronto Raptors",
+   "visitante": "LA Clippers",
+   "inicio": "2027-01-02T00:30:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "1",
+   "prob": 0.75,
+   "cuota": 1.31,
+   "valor": -0.02,
+   "ruta": "basketball/nba",
+   "estado": "pendiente",
+   "publicado": "2027-01-01T07:15:23.896Z"
+  },
+  {
+   "id": "espn|401910238",
+   "div": "basketball/nba",
+   "deporte": "Baloncesto",
+   "liga": "NBA",
+   "local": "Milwaukee Bucks",
+   "visitante": "Philadelphia 76ers",
+   "inicio": "2027-01-02T01:00:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "2",
+   "prob": 0.846,
+   "cuota": 1.16,
+   "valor": -0.015,
+   "ruta": "basketball/nba",
+   "estado": "pendiente",
+   "publicado": "2027-01-01T07:15:23.896Z"
+  },
+  {
+   "id": "espn|401910240",
+   "div": "basketball/nba",
+   "deporte": "Baloncesto",
+   "liga": "NBA",
+   "local": "Utah Jazz",
+   "visitante": "Boston Celtics",
+   "inicio": "2027-01-02T02:30:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "2",
+   "prob": 0.748,
+   "cuota": 1.31,
+   "valor": -0.02,
+   "ruta": "basketball/nba",
+   "estado": "pendiente",
+   "publicado": "2027-01-01T07:15:23.896Z"
   },
   {
    "id": "E2|Stockport|Burton|2027-01-02",
@@ -1540,51 +1593,6 @@
  ],
  "candidatas": [
   {
-   "id": "espn|401874431",
-   "div": "football/college-football",
-   "deporte": "Fútbol americano",
-   "liga": "NCAA",
-   "local": "Missouri Tigers",
-   "visitante": "Baylor Bears",
-   "inicio": "2027-01-01T00:30:00.000Z",
-   "casa": "DraftKings",
-   "tipo": "1",
-   "prob": 0.617,
-   "cuota": 1.57,
-   "valor": -0.031,
-   "ruta": "football/college-football"
-  },
-  {
-   "id": "espn|401910232",
-   "div": "basketball/nba",
-   "deporte": "Baloncesto",
-   "liga": "NBA",
-   "local": "New Orleans Pelicans",
-   "visitante": "Los Angeles Lakers",
-   "inicio": "2027-01-01T01:00:00.000Z",
-   "casa": "DraftKings",
-   "tipo": "2",
-   "prob": 0.826,
-   "cuota": 1.19,
-   "valor": -0.016,
-   "ruta": "basketball/nba"
-  },
-  {
-   "id": "espn|401873156",
-   "div": "football/nfl",
-   "deporte": "Fútbol americano",
-   "liga": "NFL",
-   "local": "Cincinnati Bengals",
-   "visitante": "Baltimore Ravens",
-   "inicio": "2027-01-01T01:15:00.000Z",
-   "casa": "DraftKings",
-   "tipo": "1",
-   "prob": 0.846,
-   "cuota": 1.16,
-   "valor": -0.015,
-   "ruta": "football/nfl"
-  },
-  {
    "id": "E1|Middlesbrough|Preston|2027-01-01",
    "div": "E1",
    "liga": "Championship",
@@ -1711,6 +1719,51 @@
    "ruta": "hockey/nhl"
   },
   {
+   "id": "espn|401910237",
+   "div": "basketball/nba",
+   "deporte": "Baloncesto",
+   "liga": "NBA",
+   "local": "Toronto Raptors",
+   "visitante": "LA Clippers",
+   "inicio": "2027-01-02T00:30:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "1",
+   "prob": 0.75,
+   "cuota": 1.31,
+   "valor": -0.02,
+   "ruta": "basketball/nba"
+  },
+  {
+   "id": "espn|401910236",
+   "div": "basketball/nba",
+   "deporte": "Baloncesto",
+   "liga": "NBA",
+   "local": "Detroit Pistons",
+   "visitante": "Orlando Magic",
+   "inicio": "2027-01-02T00:30:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "1",
+   "prob": 0.688,
+   "cuota": 1.42,
+   "valor": -0.024,
+   "ruta": "basketball/nba"
+  },
+  {
+   "id": "espn|401910238",
+   "div": "basketball/nba",
+   "deporte": "Baloncesto",
+   "liga": "NBA",
+   "local": "Milwaukee Bucks",
+   "visitante": "Philadelphia 76ers",
+   "inicio": "2027-01-02T01:00:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "2",
+   "prob": 0.846,
+   "cuota": 1.16,
+   "valor": -0.015,
+   "ruta": "basketball/nba"
+  },
+  {
    "id": "espn|401874321",
    "div": "football/college-football",
    "deporte": "Fútbol americano",
@@ -1724,6 +1777,21 @@
    "cuota": 1.57,
    "valor": -0.031,
    "ruta": "football/college-football"
+  },
+  {
+   "id": "espn|401910240",
+   "div": "basketball/nba",
+   "deporte": "Baloncesto",
+   "liga": "NBA",
+   "local": "Utah Jazz",
+   "visitante": "Boston Celtics",
+   "inicio": "2027-01-02T02:30:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "2",
+   "prob": 0.748,
+   "cuota": 1.31,
+   "valor": -0.02,
+   "ruta": "basketball/nba"
   },
   {
    "id": "I1|Cagliari|Genoa|2027-01-02",
@@ -1990,6 +2058,21 @@
    "valor": -0.024
   },
   {
+   "id": "espn|401882748",
+   "div": "SP1",
+   "deporte": "Fútbol",
+   "liga": "LaLiga",
+   "local": "Real Sociedad",
+   "visitante": "Osasuna",
+   "inicio": "2027-01-02T17:30:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "1",
+   "prob": 0.6,
+   "cuota": 1.63,
+   "valor": -0.025,
+   "ruta": "soccer/esp.1"
+  },
+  {
    "id": "F1|Toulouse|Angers|2027-01-02",
    "div": "F1",
    "liga": "Ligue 1",
@@ -2110,7 +2193,7 @@
    "inicio": "2027-01-03T01:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.79,
+   "prob": 0.789,
    "cuota": 1.24,
    "valor": -0.018,
    "ruta": "football/nfl"
@@ -2257,39 +2340,9 @@
    "inicio": "2027-01-03T18:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.737,
+   "prob": 0.738,
    "cuota": 1.33,
    "valor": -0.02,
-   "ruta": "football/nfl"
-  },
-  {
-   "id": "espn|401873159",
-   "div": "football/nfl",
-   "deporte": "Fútbol americano",
-   "liga": "NFL",
-   "local": "Tampa Bay Buccaneers",
-   "visitante": "Los Angeles Rams",
-   "inicio": "2027-01-03T18:00:00.000Z",
-   "casa": "DraftKings",
-   "tipo": "2",
-   "prob": 0.644,
-   "cuota": 1.51,
-   "valor": -0.026,
-   "ruta": "football/nfl"
-  },
-  {
-   "id": "espn|401873167",
-   "div": "football/nfl",
-   "deporte": "Fútbol americano",
-   "liga": "NFL",
-   "local": "Carolina Panthers",
-   "visitante": "Seattle Seahawks",
-   "inicio": "2027-01-03T18:00:00.000Z",
-   "casa": "DraftKings",
-   "tipo": "2",
-   "prob": 0.638,
-   "cuota": 1.53,
-   "valor": -0.026,
    "ruta": "football/nfl"
   },
   {
@@ -2302,8 +2355,38 @@
    "inicio": "2027-01-03T18:00:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.645,
-   "cuota": 1.51,
+   "prob": 0.643,
+   "cuota": 1.52,
+   "valor": -0.026,
+   "ruta": "football/nfl"
+  },
+  {
+   "id": "espn|401873159",
+   "div": "football/nfl",
+   "deporte": "Fútbol americano",
+   "liga": "NFL",
+   "local": "Tampa Bay Buccaneers",
+   "visitante": "Los Angeles Rams",
+   "inicio": "2027-01-03T18:00:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "2",
+   "prob": 0.648,
+   "cuota": 1.5,
+   "valor": -0.027,
+   "ruta": "football/nfl"
+  },
+  {
+   "id": "espn|401873167",
+   "div": "football/nfl",
+   "deporte": "Fútbol americano",
+   "liga": "NFL",
+   "local": "Carolina Panthers",
+   "visitante": "Seattle Seahawks",
+   "inicio": "2027-01-03T18:00:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "2",
+   "prob": 0.637,
+   "cuota": 1.53,
    "valor": -0.027,
    "ruta": "football/nfl"
   },
@@ -2359,9 +2442,9 @@
    "inicio": "2027-01-03T21:05:00.000Z",
    "casa": "DraftKings",
    "tipo": "2",
-   "prob": 0.688,
-   "cuota": 1.42,
-   "valor": -0.023,
+   "prob": 0.681,
+   "cuota": 1.43,
+   "valor": -0.024,
    "ruta": "football/nfl"
   },
   {
@@ -2374,9 +2457,24 @@
    "inicio": "2027-01-03T21:25:00.000Z",
    "casa": "DraftKings",
    "tipo": "1",
-   "prob": 0.687,
-   "cuota": 1.42,
-   "valor": -0.023,
+   "prob": 0.682,
+   "cuota": 1.43,
+   "valor": -0.024,
+   "ruta": "football/nfl"
+  },
+  {
+   "id": "espn|401873171",
+   "div": "football/nfl",
+   "deporte": "Fútbol americano",
+   "liga": "NFL",
+   "local": "Green Bay Packers",
+   "visitante": "Houston Texans",
+   "inicio": "2027-01-05T01:15:00.000Z",
+   "casa": "DraftKings",
+   "tipo": "1",
+   "prob": 0.619,
+   "cuota": 1.57,
+   "valor": -0.028,
    "ruta": "football/nfl"
   }
  ]
